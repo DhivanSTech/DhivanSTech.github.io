@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 470" role="img" aria-label="A 3-pin switch: the common pin joins to side A one way and side B the other way" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="470" rx="12" fill="#0d1117"/>
+<text x="40" y="46" fill="#e3b341" font-size="24" text-anchor="start">Flicked one way</text>
+<path d="M60 136H172" stroke="#ff7b72" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 94H440" stroke="#ff7b72" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 178H440" stroke="#484f58" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="180" cy="136" r="9" fill="#0d1117" stroke="#e2eaf4" stroke-width="4"/>
+<circle cx="322" cy="94" r="9" fill="#0d1117" stroke="#e2eaf4" stroke-width="4"/>
+<circle cx="322" cy="178" r="9" fill="#0d1117" stroke="#e2eaf4" stroke-width="4"/>
+<path d="M189 133L313 97" stroke="#e2eaf4" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="116" y="118" fill="#e2eaf4" font-size="20" text-anchor="middle">common</text>
+<text x="385" y="78" fill="#e2eaf4" font-size="20" text-anchor="middle">side A</text>
+<text x="385" y="210" fill="#8b949e" font-size="20" text-anchor="middle">side B</text>
+<path d="M20 226H500" stroke="#30363d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="270" fill="#e3b341" font-size="24" text-anchor="start">Flicked the other way</text>
+<path d="M60 360H172" stroke="#ff7b72" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 318H440" stroke="#484f58" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 402H440" stroke="#ff7b72" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="180" cy="360" r="9" fill="#0d1117" stroke="#e2eaf4" stroke-width="4"/>
+<circle cx="322" cy="318" r="9" fill="#0d1117" stroke="#e2eaf4" stroke-width="4"/>
+<circle cx="322" cy="402" r="9" fill="#0d1117" stroke="#e2eaf4" stroke-width="4"/>
+<path d="M189 363L313 399" stroke="#e2eaf4" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="116" y="342" fill="#e2eaf4" font-size="20" text-anchor="middle">common</text>
+<text x="385" y="302" fill="#8b949e" font-size="20" text-anchor="middle">side A</text>
+<text x="385" y="434" fill="#e2eaf4" font-size="20" text-anchor="middle">side B</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="LCD backlight and shutters compared with OLED dots that light themselves" font-family="Arial, Helvetica, sans-serif">
+<rect width="720" height="420" rx="12" fill="#0d1117"/>
+<text x="185" y="48" fill="#e2eaf4" font-size="28" text-anchor="middle" font-weight="bold">LCD</text>
+<text x="535" y="48" fill="#e2eaf4" font-size="28" text-anchor="middle" font-weight="bold">OLED</text>
+<rect x="50" y="190" width="46" height="40" rx="4" fill="#1f3a5a" stroke="#2f6fb0" stroke-width="2"/>
+<path d="M73 284V242M65 252L73 242L81 252" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73 178V110M65 120L73 110L81 120" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="106" y="190" width="46" height="40" rx="4" fill="#000" stroke="#6e7681" stroke-width="2"/>
+<path d="M129 284V242M121 252L129 242L137 252" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="162" y="190" width="46" height="40" rx="4" fill="#1f3a5a" stroke="#2f6fb0" stroke-width="2"/>
+<path d="M185 284V242M177 252L185 242L193 252" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185 178V110M177 120L185 110L193 120" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="218" y="190" width="46" height="40" rx="4" fill="#1f3a5a" stroke="#2f6fb0" stroke-width="2"/>
+<path d="M241 284V242M233 252L241 242L249 252" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M241 178V110M233 120L241 110L249 120" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="274" y="190" width="46" height="40" rx="4" fill="#000" stroke="#6e7681" stroke-width="2"/>
+<path d="M297 284V242M289 252L297 242L305 252" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="42" y="296" width="286" height="36" rx="6" fill="#e3b341" stroke="#e3b341" stroke-width="2"/>
+<text x="185" y="321" fill="#0d1117" font-size="19" text-anchor="middle" font-weight="bold">Backlight, always on</text>
+<text x="185" y="366" fill="#8b949e" font-size="18" text-anchor="middle">Shutters let light through</text>
+<text x="185" y="390" fill="#8b949e" font-size="18" text-anchor="middle">or block it</text>
+<text x="185" y="84" fill="#8b949e" font-size="17" text-anchor="middle">what you see</text>
+<rect x="400" y="190" width="46" height="40" rx="4" fill="#58a6ff" stroke="#58a6ff" stroke-width="2"/>
+<path d="M423 178V110M415 120L423 110L431 120" stroke="#58a6ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="456" y="190" width="46" height="40" rx="4" fill="#000" stroke="#6e7681" stroke-width="2"/>
+<text x="479" y="216" fill="#8b949e" font-size="16" text-anchor="middle">off</text>
+<rect x="512" y="190" width="46" height="40" rx="4" fill="#58a6ff" stroke="#58a6ff" stroke-width="2"/>
+<path d="M535 178V110M527 120L535 110L543 120" stroke="#58a6ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="568" y="190" width="46" height="40" rx="4" fill="#58a6ff" stroke="#58a6ff" stroke-width="2"/>
+<path d="M591 178V110M583 120L591 110L599 120" stroke="#58a6ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="624" y="190" width="46" height="40" rx="4" fill="#000" stroke="#6e7681" stroke-width="2"/>
+<text x="647" y="216" fill="#8b949e" font-size="16" text-anchor="middle">off</text>
+<text x="535" y="84" fill="#8b949e" font-size="17" text-anchor="middle">what you see</text>
+<text x="535" y="310" fill="#e2eaf4" font-size="19" text-anchor="middle" font-weight="bold">No backlight</text>
+<text x="535" y="366" fill="#8b949e" font-size="18" text-anchor="middle">Each dot makes its own light.</text>
+<text x="535" y="390" fill="#8b949e" font-size="18" text-anchor="middle">Black dots are off.</text>
+</svg>

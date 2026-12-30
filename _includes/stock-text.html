@@ -1,0 +1,12 @@
+{%- comment -%}
+  The one wording for a product's stock (include.stock, include.asin).
+  coming_back comes from the Pi: "week" = on its way into Amazon, "soon" = on order.
+{%- endcomment -%}
+{%- assign back = site.data.sync.coming_back[include.asin] -%}
+{%- if include.stock == "in" -%}In stock
+{%- elsif include.stock == "low" -%}Low stock
+{%- elsif back == "week" -%}Back in stock within 7 days
+{%- elsif back == "soon" -%}Back in stock soon
+{%- elsif include.coming_soon -%}Coming soon
+{%- else -%}Sold out
+{%- endif -%}

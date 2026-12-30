@@ -1,0 +1,34 @@
+{%- comment -%}
+  Counts page visits and clicks on Amazon links: sends this page's address
+  (and the product clicked) to our own counter (clicks_worker in the Amazon
+  repo). No cookies, nothing about the visitor, nothing stored in the browser.
+  A visit counts once the page has been on screen for 5 seconds, or at an
+  Amazon click if that comes first. Test browsers are left out here, other
+  robots by the counter.
+{%- endcomment -%}
+<script>
+  (function () {
+    if (navigator.webdriver || !navigator.sendBeacon) return;
+    var visited = false, seconds = 0;
+    function send(path, text) { navigator.sendBeacon("https://clicks.dhivan.uk/" + path, text); }
+    function visit() {
+      if (visited) return;
+      visited = true;
+      clearInterval(timer);
+      send("visit", location.pathname);
+    }
+    var timer = setInterval(function () {
+      if (document.visibilityState === "visible" && ++seconds >= 5) visit();
+    }, 1000);
+    function click(e) {
+      if (e.type === "auxclick" && e.button !== 1) return;  // middle click opens a tab; right click doesn't
+      var link = e.target.closest && e.target.closest('a[href*="amazon.co.uk/dp/"]');
+      var asin = link && link.href.match(/\/dp\/([A-Z0-9]{10})/);
+      if (!asin) return;
+      visit();
+      send("click", asin[1] + " " + location.pathname);
+    }
+    document.addEventListener("click", click);
+    document.addEventListener("auxclick", click);
+  })();
+</script>

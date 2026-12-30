@@ -1,0 +1,28 @@
+# Claude Code local config
+.claude/
+
+# Environment / secrets — never commit these
+scripts/set_env.ps1
+.env
+*.env
+
+# Jekyll build output
+_site/
+
+# Jekyll cache
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler local gem install (used by CI's bundler-cache)
+.bundle/
+vendor/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+Planning/

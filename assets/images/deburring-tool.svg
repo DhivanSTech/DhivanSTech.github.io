@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 640" role="img" aria-label="Before: a print with a lip at the bottom. After: a straight edge. Below, a deburring tool hooked over the edge and pulled along it" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="640" rx="12" fill="#0d1117"/>
+<text x="150" y="46" fill="#e2eaf4" font-size="24" text-anchor="middle">Before</text>
+<text x="370" y="46" fill="#e2eaf4" font-size="24" text-anchor="middle">After</text>
+<path d="M100 70H200V190H218V206H82V190H100Z" fill="#1f6feb" stroke="#79c0ff" stroke-width="2"/><path d="M200 190H218V206H200ZM82 190H100V206H82Z" fill="#ff7b72"/>
+<path d="M320 70H420V206H320Z" fill="#1f6feb" stroke="#79c0ff" stroke-width="2"/>
+<path d="M50 208H470" stroke="#8b949e" stroke-width="3"/>
+<text x="150" y="238" fill="#ff7b72" font-size="18" text-anchor="middle">lip at the bottom</text>
+<text x="370" y="238" fill="#56d364" font-size="18" text-anchor="middle">straight edge</text>
+<path d="M50 268H470" stroke="#30363d" stroke-width="2"/>
+<text x="260" y="306" fill="#e2eaf4" font-size="24" text-anchor="middle">Hook it on the edge and pull</text>
+<rect x="50" y="500" width="420" height="80" fill="#1f6feb" stroke="#79c0ff" stroke-width="2"/><rect x="262" y="482" width="208" height="18" fill="#ff7b72"/>
+<text x="150" y="548" fill="#e2eaf4" font-size="20" text-anchor="middle">already cut</text>
+<text x="366" y="548" fill="#e2eaf4" font-size="20" text-anchor="middle">still to cut</text>
+<text x="260" y="612" fill="#8b949e" font-size="18" text-anchor="middle">print turned over, lip on top</text>
+<path d="M262 506C250 508 246 494 256 486C272 474 280 462 292 446" fill="none" stroke="#e2eaf4" stroke-width="7" stroke-linecap="round"/>
+<path d="M290 449L310 422" stroke="#8b949e" stroke-width="16"/><path d="M308 425L388 336" stroke="#2f81f7" stroke-width="26" stroke-linecap="round"/>
+<path d="M345 450H425" stroke="#e3b341" stroke-width="6"/><path d="M448 450L420 436V464Z" fill="#e3b341"/>
+<text x="392" y="426" fill="#e3b341" font-size="20" text-anchor="middle">pull</text>
+<path d="M248 494C226 486 214 468 226 456C238 446 250 460 238 468" fill="none" stroke="#ff7b72" stroke-width="5" stroke-linecap="round"/>
+<text x="150" y="452" fill="#ff7b72" font-size="18" text-anchor="middle">thin curl</text>
+</svg>

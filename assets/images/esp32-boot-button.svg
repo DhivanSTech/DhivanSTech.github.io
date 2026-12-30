@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 430" role="img" aria-label="Hold BOOT, click Upload, let go when it starts writing" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="430" rx="12" fill="#0d1117"/>
+<rect x="150" y="30" width="220" height="200" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2" />
+<rect x="195" y="46" width="130" height="80" rx="5" fill="#aab4bf" stroke="#6b7280" stroke-width="2" />
+<text x="260" y="94" fill="#111111" font-size="22" text-anchor="middle" font-weight="bold">ESP32</text>
+<rect x="228" y="196" width="64" height="50" rx="8" fill="#aab4bf" stroke="#6b7280" stroke-width="2" />
+<text x="260" y="227" fill="#111111" font-size="16" text-anchor="middle">USB</text>
+<rect x="164" y="172" width="36" height="36" rx="5" fill="#30363d" stroke="#8b949e" stroke-width="3" />
+<circle cx="182" cy="190" r="9" fill="#8b949e" stroke="none" stroke-width="2"/>
+<text x="182" y="162" fill="#8b949e" font-size="15" text-anchor="middle" font-weight="bold">EN</text>
+<rect x="320" y="172" width="36" height="36" rx="5" fill="#30363d" stroke="#e3b341" stroke-width="3" />
+<circle cx="338" cy="190" r="9" fill="#e3b341" stroke="none" stroke-width="2"/>
+<text x="338" y="162" fill="#e3b341" font-size="15" text-anchor="middle" font-weight="bold">BOOT</text>
+<path d="M440 190H372" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M384 178L370 190L384 202" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="446" y="184" fill="#e3b341" font-size="20" text-anchor="start" font-weight="bold">hold</text>
+<text x="60" y="295" fill="#e2eaf4" font-size="22" text-anchor="start">1. Hold BOOT down.</text>
+<text x="60" y="329" fill="#e2eaf4" font-size="22" text-anchor="start">2. Click Upload.</text>
+<text x="60" y="363" fill="#e2eaf4" font-size="22" text-anchor="start">3. Let go when you see &#8220;Writing&#8221;.</text>
+<text x="60" y="397" fill="#8b949e" font-size="17" text-anchor="start">(EN is the reset button. On some boards: RST.)</text>
+</svg>

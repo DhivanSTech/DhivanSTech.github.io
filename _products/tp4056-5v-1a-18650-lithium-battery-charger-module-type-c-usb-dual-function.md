@@ -1,0 +1,39 @@
+---
+layout: product
+title: "TP4056 USB-C Lithium Battery Charger Module"
+description: "TP4056 USB-C charging module for a single 18650 lithium battery. Charges at 1A from 5V, with a protection circuit. For ESP32 and DIY projects."
+category: "electrical-components"
+price: "From £3.00"
+image: "https://m.media-amazon.com/images/I/41E3x3NUjpL.jpg"
+images:
+  - "https://m.media-amazon.com/images/I/61poqfadgPL.jpg"
+  - "https://m.media-amazon.com/images/I/512bZZmiykL.jpg"
+  - "https://m.media-amazon.com/images/I/51MJzW4siFL.jpg"
+featured: false
+badge: ""
+tags: []
+specs:
+  input: "USB Type-C"
+  max_charge_current: "1A"
+  battery_type: "Single 18650 Li-ion"
+  protection_features: "Onboard charge protection circuitry"
+  dimensions: "28mm x 17mm x 4mm"
+  weight: "~6g"
+related:
+  - B0DJPZHZ1X
+  - B0DH8D9N9F
+variants:
+  - label: "1 Pack"
+    asin: "B0DFKDM1NN"
+    price: "£2.92"
+    url: "https://www.amazon.co.uk/dp/B0DFKDM1NN"
+    image: "https://m.media-amazon.com/images/I/41E3x3NUjpL.jpg"
+    stock: out
+  - label: "3 Pack"
+    asin: "B0DFKNT4RG"
+    price: "£5.99"
+    url: "https://www.amazon.co.uk/dp/B0DFKNT4RG"
+    image: "https://m.media-amazon.com/images/I/41Y7TXNRivL.jpg"
+    stock: in
+---
+This compact TP4056 5V 1A 18650 Lithium Battery Charger Module is a versatile and efficient charging solution. It features a Type-C USB charging port and a dedicated charging board with protection circuitry. The module can charge single 18650 lithium batteries at a rate of 1A, ensuring safe and reliable charging. Its dual-function design allows it to be used as a power bank or a charger, making it a convenient choice for powering various devices. With its compact size and robust construction, this charger module is ideal for electronics projects, portable gadgets, and other applications requiring a reliable power source. Precise measurements are 28mm x 17mm x 4mm, and it weighs approximately 6g.

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-label="Colour LCD to ESP32 SPI wiring" font-family="Arial, Helvetica, sans-serif">
+<rect width="720" height="440" rx="12" fill="#0d1117"/>
+<rect x="20" y="30" width="240" height="380" rx="10" fill="#10253f" stroke="#2f6fb0" stroke-width="2"/>
+<text x="100" y="70" fill="#e2eaf4" font-size="22" text-anchor="middle" font-weight="bold">Colour LCD</text>
+<rect x="45" y="130" width="110" height="110" rx="10" fill="#000" stroke="#30363d" stroke-width="2"/>
+<rect x="53" y="208" width="15" height="17" fill="#ff7b72"/>
+<rect x="72" y="191" width="15" height="34" fill="#e3b341"/>
+<rect x="91" y="174" width="15" height="51" fill="#56d364"/>
+<rect x="110" y="157" width="15" height="68" fill="#58a6ff"/>
+<rect x="129" y="140" width="15" height="85" fill="#d2a8ff"/>
+<rect x="500" y="30" width="200" height="380" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="620" y="70" fill="#e2eaf4" font-size="24" text-anchor="middle" font-weight="bold">ESP32</text>
+<path d="M260 105H500" stroke="#8b949e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260" cy="105" r="7" fill="#8b949e"/>
+<circle cx="500" cy="105" r="7" fill="#8b949e"/>
+<text x="246" y="112" fill="#e2eaf4" font-size="19" text-anchor="end">GND</text>
+<text x="514" y="112" fill="#e2eaf4" font-size="19" text-anchor="start">GND</text>
+<path d="M260 145H500" stroke="#ff7b72" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260" cy="145" r="7" fill="#ff7b72"/>
+<circle cx="500" cy="145" r="7" fill="#ff7b72"/>
+<text x="246" y="152" fill="#e2eaf4" font-size="19" text-anchor="end">VCC</text>
+<text x="514" y="152" fill="#e2eaf4" font-size="19" text-anchor="start">3V3</text>
+<path d="M260 185H500" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260" cy="185" r="7" fill="#e3b341"/>
+<circle cx="500" cy="185" r="7" fill="#e3b341"/>
+<text x="246" y="192" fill="#e2eaf4" font-size="19" text-anchor="end">SCL</text>
+<text x="514" y="192" fill="#e2eaf4" font-size="19" text-anchor="start">GPIO 18</text>
+<path d="M260 225H500" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260" cy="225" r="7" fill="#56d364"/>
+<circle cx="500" cy="225" r="7" fill="#56d364"/>
+<text x="246" y="232" fill="#e2eaf4" font-size="19" text-anchor="end">SDA</text>
+<text x="514" y="232" fill="#e2eaf4" font-size="19" text-anchor="start">GPIO 23</text>
+<path d="M260 265H500" stroke="#d2a8ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260" cy="265" r="7" fill="#d2a8ff"/>
+<circle cx="500" cy="265" r="7" fill="#d2a8ff"/>
+<text x="246" y="272" fill="#e2eaf4" font-size="19" text-anchor="end">RES</text>
+<text x="514" y="272" fill="#e2eaf4" font-size="19" text-anchor="start">GPIO 26</text>
+<path d="M260 305H500" stroke="#58a6ff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260" cy="305" r="7" fill="#58a6ff"/>
+<circle cx="500" cy="305" r="7" fill="#58a6ff"/>
+<text x="246" y="312" fill="#e2eaf4" font-size="19" text-anchor="end">DC</text>
+<text x="514" y="312" fill="#e2eaf4" font-size="19" text-anchor="start">GPIO 27</text>
+<path d="M260 345H500" stroke="#ffa657" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260" cy="345" r="7" fill="#ffa657"/>
+<circle cx="500" cy="345" r="7" fill="#ffa657"/>
+<text x="246" y="352" fill="#e2eaf4" font-size="19" text-anchor="end">CS</text>
+<text x="514" y="352" fill="#e2eaf4" font-size="19" text-anchor="start">GPIO 25</text>
+<path d="M260 385H500" stroke="#ff7b72" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260" cy="385" r="7" fill="#ff7b72"/>
+<circle cx="500" cy="385" r="7" fill="#ff7b72"/>
+<text x="246" y="392" fill="#e2eaf4" font-size="19" text-anchor="end">BLK</text>
+<text x="514" y="392" fill="#e2eaf4" font-size="19" text-anchor="start">3V3</text>
+</svg>

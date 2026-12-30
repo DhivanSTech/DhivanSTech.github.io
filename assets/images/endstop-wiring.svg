@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" role="img" aria-label="D2F-01 endstop switch: C to GND and NC to the signal pin on the printer board. NO is not used" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="560" rx="12" fill="#0d1117"/>
+<rect x="50" y="30" width="420" height="260" rx="12" fill="#10253f" stroke="#2f6fb0" stroke-width="2"/><text x="260" y="0" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle"></text>
+<text x="260" y="64" fill="#e2eaf4" font-size="24" text-anchor="middle">D2F-01 switch</text>
+<text x="260" y="90" fill="#8b949e" font-size="18" text-anchor="middle">drawn not pressed</text>
+<g fill="none" stroke-width="5" stroke-linejoin="round"><path d="M120 290V185" stroke="#e2eaf4"/><path d="M120 185L342 158" stroke="#e2eaf4"/><path d="M340 148H400V290" stroke="#e2eaf4"/><path d="M340 212V235H260V290" stroke="#8b949e"/></g>
+<circle cx="120" cy="185" r="7" fill="#e2eaf4"/><circle cx="340" cy="148" r="7" fill="#10253f" stroke="#e2eaf4" stroke-width="4"/><circle cx="340" cy="212" r="7" fill="#10253f" stroke="#8b949e" stroke-width="4"/>
+<path d="M210 110V174" stroke="#e3b341" stroke-width="4" stroke-dasharray="7 5"/><path d="M192 110H228" stroke="#e3b341" stroke-width="6" stroke-linecap="round"/>
+<text x="182" y="130" fill="#e3b341" font-size="18" text-anchor="end">button</text>
+<text x="104" y="276" fill="#e2eaf4" font-size="20" text-anchor="end">C</text>
+<text x="244" y="276" fill="#8b949e" font-size="20" text-anchor="end">NO</text>
+<text x="416" y="276" fill="#e2eaf4" font-size="20" text-anchor="start">NC</text>
+<rect x="50" y="430" width="420" height="100" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/><text x="260" y="488" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle">Printer board</text>
+<path d="M120 290V430" stroke="#8b949e" stroke-width="6"/>
+<circle cx="120" cy="290" r="8" fill="#8b949e"/>
+<circle cx="120" cy="430" r="8" fill="#8b949e"/>
+<path d="M400 290V430" stroke="#56d364" stroke-width="6"/>
+<circle cx="400" cy="290" r="8" fill="#56d364"/>
+<circle cx="400" cy="430" r="8" fill="#56d364"/>
+<circle cx="260" cy="290" r="8" fill="#8b949e"/>
+<text x="260" y="328" fill="#8b949e" font-size="18" text-anchor="middle">not used</text>
+<text x="120" y="462" fill="#e2eaf4" font-size="18" text-anchor="middle">GND</text>
+<text x="400" y="462" fill="#e2eaf4" font-size="18" text-anchor="middle">Signal (S)</text>
+</svg>

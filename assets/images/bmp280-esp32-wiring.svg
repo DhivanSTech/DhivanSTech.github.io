@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-label="ESP32 to BMP280 wiring: 3V3 to VCC, GND to GND, GPIO 22 to SCL, GPIO 21 to SDA" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="470" rx="12" fill="#0d1117"/>
+<rect x="40" y="40" width="230" height="390" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="155" y="88" fill="#e2eaf4" font-size="28" font-weight="bold" text-anchor="middle">ESP32</text>
+<rect x="530" y="40" width="230" height="390" rx="12" fill="#2a1b4a" stroke="#6e56b0" stroke-width="2"/>
+<text x="645" y="88" fill="#e2eaf4" font-size="28" font-weight="bold" text-anchor="middle">BMP280</text>
+<line x1="258" y1="140" x2="542" y2="140" stroke="#ff7b72" stroke-width="6" stroke-linecap="round"/>
+<circle cx="258" cy="140" r="9" fill="#ff7b72"/><circle cx="542" cy="140" r="9" fill="#ff7b72"/>
+<text x="236" y="148" fill="#e2eaf4" font-size="23" text-anchor="end">3V3</text>
+<text x="566" y="148" fill="#e2eaf4" font-size="23">VCC</text>
+<line x1="258" y1="190" x2="542" y2="190" stroke="#8b949e" stroke-width="6" stroke-linecap="round"/>
+<circle cx="258" cy="190" r="9" fill="#8b949e"/><circle cx="542" cy="190" r="9" fill="#8b949e"/>
+<text x="236" y="198" fill="#e2eaf4" font-size="23" text-anchor="end">GND</text>
+<text x="566" y="198" fill="#e2eaf4" font-size="23">GND</text>
+<line x1="258" y1="240" x2="542" y2="240" stroke="#f2cc60" stroke-width="6" stroke-linecap="round"/>
+<circle cx="258" cy="240" r="9" fill="#f2cc60"/><circle cx="542" cy="240" r="9" fill="#f2cc60"/>
+<text x="236" y="248" fill="#e2eaf4" font-size="23" text-anchor="end">GPIO 22</text>
+<text x="566" y="248" fill="#e2eaf4" font-size="23">SCL</text>
+<line x1="258" y1="290" x2="542" y2="290" stroke="#00e5ff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="258" cy="290" r="9" fill="#00e5ff"/><circle cx="542" cy="290" r="9" fill="#00e5ff"/>
+<text x="236" y="298" fill="#e2eaf4" font-size="23" text-anchor="end">GPIO 21</text>
+<text x="566" y="298" fill="#e2eaf4" font-size="23">SDA</text>
+<circle cx="542" cy="340" r="9" fill="none" stroke="#8b949e" stroke-width="2"/>
+<text x="566" y="348" fill="#8b949e" font-size="23">CSB</text>
+<circle cx="542" cy="382" r="9" fill="none" stroke="#8b949e" stroke-width="2"/>
+<text x="566" y="390" fill="#8b949e" font-size="23">SDO</text>
+<text x="400" y="352" fill="#8b949e" font-size="18" text-anchor="middle">6-pin sensor only:</text>
+<text x="400" y="377" fill="#8b949e" font-size="18" text-anchor="middle">leave these two empty</text>
+</svg>

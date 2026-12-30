@@ -1,0 +1,16 @@
+{%- comment -%}
+  A rough cost from today's Amazon prices, rounded up to the next pound.
+  asins: comma separated, repeat one to buy two. before / after: the words round it.
+  Prices come from the Pi with the rest of the shop. If any is missing it says nothing at all.
+{%- endcomment -%}
+{%- assign asins = include.asins | split: "," -%}
+{%- assign total = 0 -%}
+{%- assign known = true -%}
+{%- for asin in asins -%}
+  {%- assign part = site.data.catalog | where: "asin", asin | first -%}
+  {%- assign amount = part.price_amount | plus: 0 -%}
+  {%- if amount > 0 -%}{%- assign total = total | plus: amount -%}{%- else -%}{%- assign known = false -%}{%- endif -%}
+{%- endfor -%}
+{%- if known and total > 0 -%}
+{{ include.before }}£{{ total | round: 2 | ceil }}{{ include.after }}
+{%- endif -%}

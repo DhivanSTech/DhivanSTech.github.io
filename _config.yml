@@ -1,0 +1,65 @@
+title: DhivanSTech
+tagline: "Engineering-grade components & tools for makers"
+description: >-
+  DhivanSTech (DST) is an electronics brand supplying DIY maker components
+  and test equipment via Amazon. We also write simple guides on how to use them.
+baseurl: ""
+url: "https://dhivanstech.co.uk"
+author: DhivanSTech
+google_analytics: G-1CZSYEX3KL
+
+# Collections
+collections:
+  products:
+    output: true
+    permalink: /shop/:name/
+  bundles:
+    output: true
+    permalink: /bundles/:name/
+
+# Default layouts per collection
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: bundles
+    values:
+      layout: bundle
+
+# Build settings
+theme: minima
+# date: front matter here is for display/sorting only, not scheduled
+# publishing — don't let a CI runner's UTC clock silently 404 a page that
+# was authored "today" in a timezone ahead of UTC.
+future: true
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  # Working notes, not pages
+  - CLAUDE.md
+  - NEXT_STEPS.md
+  - .gitignore
+  - _site/
+  - vendor/
+  # Planning doc for pasting into Claude Code sessions, not a real page --
+  # contains literal example Liquid syntax (e.g. `{% bom asins="..." %}`)
+  # that breaks the build if Jekyll tries to render it.
+  - Planning/dst-expansion-plan.md
+  # Strategic planning doc, not a real page -- would otherwise publish as
+  # an unstyled, publicly-indexed page at /dst-growth-strategy/.
+  - Planning/dst-growth-strategy.md
+  # Internal reference for site/content conventions, not a real page --
+  # same reasoning as dst-growth-strategy.md above.
+  - dst-content-style-guide.md

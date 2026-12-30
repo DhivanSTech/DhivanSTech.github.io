@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 640" role="img" aria-label="First cut away from the print, then cut with the flat side against the print" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="640" rx="12" fill="#0d1117"/>
+<text x="40" y="50" fill="#e3b341" font-size="26" text-anchor="start">1</text>
+<text x="70" y="50" fill="#e2eaf4" font-size="24" text-anchor="start">Cut the supports up first</text>
+<rect x="60" y="80" width="400" height="56" rx="0" fill="#1f6feb" stroke="none" stroke-width="2" />
+<text x="260" y="116" fill="#e2eaf4" font-size="20" text-anchor="middle">print</text>
+<rect x="110" y="136" width="12" height="130" rx="0" fill="#e3b341" stroke="none" stroke-width="2" />
+<rect x="170" y="136" width="12" height="130" rx="0" fill="#e3b341" stroke="none" stroke-width="2" />
+<rect x="230" y="136" width="12" height="130" rx="0" fill="#e3b341" stroke="none" stroke-width="2" />
+<path d="M80 206H262" stroke="#ff7b72" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 9"/>
+<text x="280" y="200" fill="#ff7b72" font-size="20" text-anchor="start">cut here first,</text>
+<text x="280" y="226" fill="#ff7b72" font-size="20" text-anchor="start">away from the print</text>
+<text x="280" y="262" fill="#e3b341" font-size="18" text-anchor="start">supports</text>
+<path d="M20 290H500" stroke="#30363d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="334" fill="#e3b341" font-size="26" text-anchor="start">2</text>
+<text x="70" y="334" fill="#e2eaf4" font-size="24" text-anchor="start">Flat side against the print</text>
+<rect x="60" y="364" width="400" height="56" rx="0" fill="#1f6feb" stroke="none" stroke-width="2" />
+<text x="260" y="400" fill="#e2eaf4" font-size="20" text-anchor="middle">print</text>
+<rect x="110" y="420" width="12" height="44" rx="0" fill="#e3b341" stroke="none" stroke-width="2" />
+<rect x="170" y="420" width="12" height="44" rx="0" fill="#e3b341" stroke="none" stroke-width="2" />
+<rect x="230" y="420" width="12" height="44" rx="0" fill="#e3b341" stroke="none" stroke-width="2" />
+<path d="M250 423L410 423L410 470L250 429Z" stroke="#c9d1d9" stroke-width="2" fill="#c9d1d9" stroke-linecap="round" stroke-linejoin="round" />
+<text x="424" y="452" fill="#8b949e" font-size="18" text-anchor="start">cutters</text>
+<path d="M60 423H246" stroke="#ff7b72" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 9"/>
+<path d="M330 530L330 478" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 478L338.2 491.7" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 478L321.8 491.7" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="330" y="560" fill="#56d364" font-size="20" text-anchor="middle">flat side up, touching the print</text>
+<text x="260" y="604" fill="#8b949e" font-size="18" text-anchor="middle">Then smooth what is left</text>
+</svg>

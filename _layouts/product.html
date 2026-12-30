@@ -1,0 +1,370 @@
+---
+layout: default
+---
+
+{% comment %} Options people can buy come first, and the page opens on the first of them. {% endcomment %}
+{% assign variants = "" | split: "" %}
+{% assign sold_out_variants = "" | split: "" %}
+{% for v in page.variants %}
+  {% if v.stock == "in" or v.stock == "low" %}{% assign variants = variants | push: v %}{% else %}{% assign sold_out_variants = sold_out_variants | push: v %}{% endif %}
+{% endfor %}
+{% assign variants = variants | concat: sold_out_variants %}
+{% assign shown = variants | first | default: page %}
+{% assign shown_url = shown.amazon_url | default: shown.url %}
+{% assign shown_image = shown.image | default: page.image %}
+{% assign catalog_product = site.data.catalog | where: "asin", shown.asin | first %}
+
+<article class="product-detail">
+
+  <div class="product-detail-columns">
+
+    <!-- ── Left column: images ── -->
+    <div class="product-detail-left">
+      <div class="product-main-image-wrap">
+        <img
+          id="product-main-image"
+          src="{{ shown_image | default: '/assets/images/products/placeholder.svg' }}"
+          alt="{{ page.title }}"
+          onerror="this.src='/assets/images/products/placeholder.svg'">
+      </div>
+
+      {% if page.images and page.images.size > 0 %}
+      <div class="product-thumbnails">
+        {% if page.image %}
+        <button class="product-thumb active" data-src="{{ page.image }}" type="button" aria-label="Main image" onclick="swapImage(this)">
+          <img src="{{ page.image }}" alt="{{ page.title }}" onerror="this.src='/assets/images/products/placeholder.svg'">
+        </button>
+        {% endif %}
+        {% for img in page.images %}
+        <button class="product-thumb" data-src="{{ img }}" type="button" aria-label="Image {{ forloop.index }}" onclick="swapImage(this)">
+          <img src="{{ img }}" alt="{{ page.title }}" onerror="this.src='/assets/images/products/placeholder.svg'">
+        </button>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- ── Right column: details ── -->
+    <div class="product-detail-right">
+
+      {% if page.category %}
+      <span class="product-category-tag">{{ page.category | replace: '-', ' ' }}</span>
+      {% endif %}
+
+      <h1 class="product-detail-title">{{ page.title }}</h1>
+
+      {% if page.rating %}
+      {% assign rating_full = page.rating | floor %}
+      {% assign rating_frac = page.rating | minus: rating_full %}
+      {% assign rating_next = rating_full | plus: 1 %}
+      <div class="product-star-rating" title="{{ page.rating }} out of 5">
+        {% for i in (1..5) %}{% if forloop.index <= rating_full %}<span class="star star-full">★</span>{% elsif forloop.index == rating_next and rating_frac >= 0.5 %}<span class="star star-half">★</span>{% else %}<span class="star star-empty">☆</span>{% endif %}{% endfor %}
+        {% if page.reviews %}<span class="review-count">({{ page.reviews }} reviews)</span>{% endif %}
+      </div>
+      {% endif %}
+
+      <div class="product-detail-price" id="product-price">{{ shown.price }}</div>
+
+      {% if catalog_product %}
+      <p class="product-stock-note">
+        {% capture shown_text %}{% include stock-text.html stock=catalog_product.stock asin=shown.asin coming_soon=page.coming_soon %}{% endcapture %}
+        <span id="stock-status-text" class="stock-status--{{ catalog_product.stock }}{% unless catalog_product.in_stock or shown_text == "Sold out" %} stock-status--coming{% endunless %}">{{ shown_text }}</span>
+        {% if catalog_product.updated_at %}<span id="stock-updated-date">Updated {{ catalog_product.updated_at | date: "%Y-%m-%d" }}</span>{% endif %}
+      </p>
+      {% endif %}
+
+      {% if page.description %}
+      <p class="product-detail-desc">{{ page.description }}</p>
+      {% endif %}
+
+      <div class="product-specs-panel">
+        <div class="product-specs-heading">
+          <h3>Specs</h3>
+          {% assign is_tested = false %}
+          {% if page.verified_specs != nil and page.verified_specs != empty %}{% assign is_tested = true %}{% endif %}
+          {% if is_tested %}
+          <span class="tested-by-dst-badge">&#10003; Tested by DST</span>
+          {% endif %}
+        </div>
+
+        {% assign display_specs = page.specs %}
+        {% if variants.size > 0 and shown.specs %}
+          {% assign display_specs = shown.specs %}
+        {% endif %}
+        {% assign spec_fields = nil %}
+        {% for group in site.data.spec_schema %}
+          {% if group[1].products contains page.slug %}
+            {% assign spec_fields = group[1].fields %}
+            {% break %}
+          {% endif %}
+        {% endfor %}
+
+        {% if display_specs != nil and display_specs != empty %}
+        <table class="product-specs-table">
+          <tbody>
+            {% if spec_fields %}
+              {% for field in spec_fields %}
+                {% assign val = display_specs[field.key] %}
+                {% if val %}
+                <tr>
+                  <td>{{ field.label }}</td>
+                  <td>{{ val }}{% if page.verified_specs contains field.key %} <span class="spec-verified-check" title="Physically tested by DST">&#10003;</span>{% endif %}</td>
+                </tr>
+                {% endif %}
+              {% endfor %}
+            {% else %}
+              {% for spec in display_specs %}
+              <tr>
+                <td>{{ spec[0] | replace: '_', ' ' | capitalize }}</td>
+                <td>{{ spec[1] }}{% if page.verified_specs contains spec[0] %} <span class="spec-verified-check" title="Physically tested by DST">&#10003;</span>{% endif %}</td>
+              </tr>
+              {% endfor %}
+            {% endif %}
+          </tbody>
+        </table>
+        {% else %}
+        <p class="product-specs-note">Full specs for this product haven't been added yet.</p>
+        {% endif %}
+
+        <p class="product-specs-note">Specs come from the manufacturer or listing. A checkmark means DST has physically tested and confirmed that one.</p>
+
+        {% if page.test_notes %}
+        <p class="product-specs-note">{{ page.test_notes }}</p>
+        {% endif %}
+
+        {% assign mistake_subject = "Possible spec correction: " | append: page.title | url_encode %}
+        <p class="product-specs-report">
+          <a href="mailto:dhivanshahtech+corrections@gmail.com?subject={{ mistake_subject }}">Spot a mistake in these specs? Let us know &rarr;</a>
+        </p>
+
+        {% if page.guide_url %}
+        <a class="datasheet-link" href="{{ page.guide_url | relative_url }}">Setup guide</a>
+        {% endif %}
+        {% if page.datasheet_url %}
+        <a class="datasheet-link" href="{{ page.datasheet_url }}" target="_blank" rel="noopener noreferrer">Datasheet</a>
+        {% endif %}
+      </div>
+
+      {% if catalog_product.sparkline_points %}
+      <div class="product-price-history" aria-label="Price history">
+        <div class="product-price-history-top">
+          <span>Price trend</span>
+          {% if catalog_product.lowest_90d %}<span id="price-trend-low">90-day low: {{ catalog_product.currency }} {{ catalog_product.lowest_90d }}</span>{% endif %}
+        </div>
+        <svg viewBox="0 0 100 40" preserveAspectRatio="none" role="img" aria-label="Recent price trend">
+          <polyline id="price-trend-line" points="{{ catalog_product.sparkline_points }}" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"></polyline>
+        </svg>
+      </div>
+      {% endif %}
+
+      {% if page.variants %}
+      <div class="product-variants-select">
+        <p class="product-variants-label">Choose variant</p>
+        <div class="product-variant-buttons" id="variant-buttons">
+          {% for v in variants %}
+          {% assign v_catalog = site.data.catalog | where: "asin", v.asin | first %}
+          {% capture v_text %}{% include stock-text.html stock=v.stock asin=v.asin coming_soon=page.coming_soon %}{% endcapture %}
+          <button
+            class="variant-btn{% if forloop.first %} selected{% endif %}{% unless v_catalog.in_stock %} variant-btn--sold-out{% endunless %}"
+            data-asin="{{ v.asin }}"
+            data-price="{{ v.price }}"
+            data-price-amount="{{ v_catalog.price_amount }}"
+            data-url="{{ v.amazon_url | default: v.url }}"
+            data-stock="{{ v.stock }}"
+            data-stock-text="{{ v_text }}"
+            data-image="{{ v.image }}"
+            data-sparkline="{{ v_catalog.sparkline_points }}"
+            data-lowest90d="{{ v_catalog.lowest_90d }}"
+            data-currency="{{ v_catalog.currency }}"
+            data-updated="{{ v_catalog.updated_at | date: "%Y-%m-%d" }}"
+            onclick="selectVariant(this)"
+            type="button">{{ v.name | default: v.label }}{% unless v_catalog.in_stock %} · {{ v_text | downcase }}{% endunless %}</button>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      <a
+        id="amazon-btn"
+        href="{{ shown_url }}"
+        class="btn-amazon-full"
+        target="_blank"
+        rel="noopener noreferrer">View on Amazon &rarr;</a>
+
+      <button
+        id="kit-btn"
+        type="button"
+        class="btn-add-kit btn-add-kit-detail"
+        data-kit-asin="{{ shown.asin }}"
+        data-kit-title="{{ page.title | escape }}"
+        data-kit-price="{{ shown.price }}"
+        data-kit-price-amount="{{ catalog_product.price_amount }}"
+        data-kit-image="{{ shown_image }}"
+        data-kit-page-url="{{ page.url | relative_url }}"
+        data-kit-amazon-url="{{ shown_url }}">+ Add to Kit</button>
+
+      <p class="product-amazon-note">Sold by us, DST, on Amazon. "Add to Kit" collects parts on the <a href="/kit/">Kit page</a>, with a link to each one on Amazon.</p>
+
+      <a href="/shop/" class="product-back-link">&larr; Back to Shop</a>
+
+    </div>
+  </div>
+
+  <div class="product-body-content">
+    {{ content }}
+  </div>
+
+  {% assign featured_count = 0 %}
+  {% assign page_asins = "|" %}
+  {% if page.asin %}
+    {% assign page_asins = page_asins | append: page.asin | append: "|" %}
+  {% endif %}
+  {% if page.variants %}
+    {% for variant in page.variants %}
+      {% assign page_asins = page_asins | append: variant.asin | append: "|" %}
+    {% endfor %}
+  {% endif %}
+  {% capture featured_links %}
+    {% for post in site.posts %}
+      {% for ref in post.products %}
+        {% assign ref_asin = ref.asin | default: ref %}
+        {% assign ref_token = "|" | append: ref_asin | append: "|" %}
+        {% if page_asins contains ref_token %}
+          {% assign featured_count = featured_count | plus: 1 %}
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          {% break %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  {% endcapture %}
+  {% if featured_count > 0 %}
+  <section class="featured-in">
+    <h2>Featured In</h2>
+    <div class="featured-in-list">{{ featured_links }}</div>
+  </section>
+  {% endif %}
+
+  {% comment %} In-stock products only: what people buy with this one, then our own picks, then the best sellers. {% endcomment %}
+  {% assign pairs = "" | split: "" %}
+  {% if variants.size > 0 %}
+    {% for v in variants %}{% assign with_v = site.data.sync.bought_together[v.asin] %}{% if with_v %}{% assign pairs = pairs | concat: with_v %}{% endif %}{% endfor %}
+  {% else %}
+    {% assign with_page = site.data.sync.bought_together[page.asin] %}{% if with_page %}{% assign pairs = with_page %}{% endif %}
+  {% endif %}
+  {% if page.related %}{% assign pairs = pairs | concat: page.related %}{% endif %}
+  {% assign suggestions = "" | split: "" %}
+  {% for asin in pairs %}
+    {% assign p = site.data.catalog | where: "asin", asin | first %}
+    {% assign same_page = suggestions | where: "slug", p.slug %}
+    {% if p.in_stock and p.slug != page.slug and same_page.size == 0 and suggestions.size < 4 %}{% assign suggestions = suggestions | push: p %}{% endif %}
+  {% endfor %}
+  {% assign suggestions_title = "Pairs Well With" %}
+  {% if suggestions.size == 0 %}
+    {% assign suggestions_title = "Popular Right Now" %}
+    {% for asin in site.data.sync.best_sellers %}
+      {% assign p = site.data.catalog | where: "asin", asin | first %}
+      {% assign same_page = suggestions | where: "slug", p.slug %}
+      {% if p.in_stock and p.slug != page.slug and same_page.size == 0 and suggestions.size < 4 %}{% assign suggestions = suggestions | push: p %}{% endif %}
+    {% endfor %}
+  {% endif %}
+  {% if suggestions.size > 0 %}
+  <section class="related-products">
+    <h2>{{ suggestions_title }}</h2>
+    <div class="related-products-list">
+      {% for p in suggestions %}
+      <article class="related-product">
+        <a href="{{ p.page_url | relative_url }}">{{ p.title }}</a>
+        <span>{{ p.price }} · In stock</span>
+        <a href="{{ p.amazon_url }}" target="_blank" rel="noopener noreferrer">Amazon</a>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+</article>
+
+{% assign structured_price = catalog_product.price_value | default: catalog_product.price_amount %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | default: content | strip_html | strip_newlines | truncate: 300 | jsonify }},
+  "brand": {
+    "@type": "Brand",
+    "name": "DST"
+  },
+  {% if catalog_product and catalog_product.asin %}"sku": {{ catalog_product.asin | jsonify }},{% elsif page.asin %}"sku": {{ page.asin | jsonify }},{% endif %}
+  {% if page.image %}"image": {{ page.image | jsonify }},{% endif %}
+  "offers": {
+    "@type": "Offer",
+    "url": {{ shown_url | jsonify }},
+    "priceCurrency": {{ catalog_product.currency | default: "GBP" | jsonify }},
+    {% if structured_price %}"price": {{ structured_price | jsonify }},{% endif %}
+    "availability": "https://schema.org/{% if catalog_product and catalog_product.in_stock %}InStock{% else %}OutOfStock{% endif %}"
+  }
+}
+</script>
+
+<script>
+(function () {
+  function swapImage(thumb) {
+    var main = document.getElementById('product-main-image');
+    if (!main) return;
+    main.src = thumb.dataset.src;
+    document.querySelectorAll('.product-thumb').forEach(function (t) {
+      t.classList.remove('active');
+    });
+    thumb.classList.add('active');
+  }
+
+  function selectVariant(btn) {
+    document.querySelectorAll('.variant-btn').forEach(function (b) {
+      b.classList.remove('selected');
+    });
+    btn.classList.add('selected');
+    var priceEl = document.getElementById('product-price');
+    if (priceEl && btn.dataset.price) priceEl.textContent = btn.dataset.price;
+    var amazonBtn = document.getElementById('amazon-btn');
+    if (amazonBtn && btn.dataset.url) amazonBtn.href = btn.dataset.url;
+
+    var kitBtn = document.getElementById('kit-btn');
+    if (kitBtn) {
+      if (btn.dataset.asin) kitBtn.dataset.kitAsin = btn.dataset.asin;
+      if (btn.dataset.price) kitBtn.dataset.kitPrice = btn.dataset.price;
+      if (btn.dataset.priceAmount) kitBtn.dataset.kitPriceAmount = btn.dataset.priceAmount;
+      if (btn.dataset.image) kitBtn.dataset.kitImage = btn.dataset.image;
+      if (btn.dataset.url) kitBtn.dataset.kitAmazonUrl = btn.dataset.url;
+    }
+
+    var stockText = document.getElementById('stock-status-text');
+    if (stockText && btn.dataset.stock) {
+      stockText.textContent = btn.dataset.stockText;
+      stockText.className = 'stock-status--' + btn.dataset.stock + (btn.dataset.stock === 'out' && btn.dataset.stockText !== 'Sold out' ? ' stock-status--coming' : '');
+    }
+
+    var updatedEl = document.getElementById('stock-updated-date');
+    if (updatedEl && btn.dataset.updated) updatedEl.textContent = 'Updated ' + btn.dataset.updated;
+
+    var mainImage = document.getElementById('product-main-image');
+    if (mainImage && btn.dataset.image) {
+      mainImage.src = btn.dataset.image;
+      document.querySelectorAll('.product-thumb').forEach(function (t) {
+        t.classList.toggle('active', t.dataset.src === btn.dataset.image);
+      });
+    }
+
+    var sparklineEl = document.getElementById('price-trend-line');
+    if (sparklineEl && btn.dataset.sparkline) sparklineEl.setAttribute('points', btn.dataset.sparkline);
+
+    var lowestEl = document.getElementById('price-trend-low');
+    if (lowestEl && btn.dataset.lowest90d) {
+      lowestEl.textContent = '90-day low: ' + (btn.dataset.currency || '') + ' ' + btn.dataset.lowest90d;
+    }
+  }
+
+  window.swapImage = swapImage;
+  window.selectVariant = selectVariant;
+})();
+</script>

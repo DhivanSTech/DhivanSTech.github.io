@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-label="ESP32 to level shifter to 16x2 LCD wiring" font-family="Arial, Helvetica, sans-serif">
+<rect width="720" height="520" rx="12" fill="#0d1117"/>
+<rect x="20" y="60" width="150" height="400" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="95" y="96" fill="#e2eaf4" font-size="24" text-anchor="middle" font-weight="bold">ESP32</text>
+<rect x="275" y="130" width="170" height="250" rx="10" fill="#3a1622" stroke="#ff7b72" stroke-width="2"/>
+<text x="360" y="160" fill="#e2eaf4" font-size="21" text-anchor="middle" font-weight="bold">Level shifter</text>
+<rect x="550" y="60" width="150" height="400" rx="10" fill="#10253f" stroke="#2f6fb0" stroke-width="2"/>
+<text x="625" y="96" fill="#e2eaf4" font-size="24" text-anchor="middle" font-weight="bold">16x2 LCD</text>
+<text x="625" y="120" fill="#8b949e" font-size="16" text-anchor="middle">with backpack</text>
+<path d="M170 200H275" stroke="#ffa657" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="200" r="7" fill="#ffa657"/>
+<circle cx="275" cy="200" r="7" fill="#ffa657"/>
+<text x="158" y="207" fill="#e2eaf4" font-size="19" text-anchor="end">3V3</text>
+<text x="287" y="207" fill="#e2eaf4" font-size="18" text-anchor="start">LV</text>
+<path d="M170 245H275" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="245" r="7" fill="#56d364"/>
+<circle cx="275" cy="245" r="7" fill="#56d364"/>
+<text x="158" y="252" fill="#e2eaf4" font-size="19" text-anchor="end">GPIO 21</text>
+<text x="287" y="252" fill="#e2eaf4" font-size="18" text-anchor="start">LV1</text>
+<path d="M170 290H275" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="290" r="7" fill="#e3b341"/>
+<circle cx="275" cy="290" r="7" fill="#e3b341"/>
+<text x="158" y="297" fill="#e2eaf4" font-size="19" text-anchor="end">GPIO 22</text>
+<text x="287" y="297" fill="#e2eaf4" font-size="18" text-anchor="start">LV2</text>
+<path d="M170 335H275" stroke="#8b949e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="335" r="7" fill="#8b949e"/>
+<circle cx="275" cy="335" r="7" fill="#8b949e"/>
+<text x="158" y="342" fill="#e2eaf4" font-size="19" text-anchor="end">GND</text>
+<text x="287" y="342" fill="#e2eaf4" font-size="18" text-anchor="start">GND</text>
+<path d="M445 200H550" stroke="#ff7b72" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="445" cy="200" r="7" fill="#ff7b72"/>
+<circle cx="550" cy="200" r="7" fill="#ff7b72"/>
+<text x="433" y="207" fill="#e2eaf4" font-size="18" text-anchor="end">HV</text>
+<text x="562" y="207" fill="#e2eaf4" font-size="19" text-anchor="start">VCC</text>
+<path d="M445 245H550" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="445" cy="245" r="7" fill="#56d364"/>
+<circle cx="550" cy="245" r="7" fill="#56d364"/>
+<text x="433" y="252" fill="#e2eaf4" font-size="18" text-anchor="end">HV1</text>
+<text x="562" y="252" fill="#e2eaf4" font-size="19" text-anchor="start">SDA</text>
+<path d="M445 290H550" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="445" cy="290" r="7" fill="#e3b341"/>
+<circle cx="550" cy="290" r="7" fill="#e3b341"/>
+<text x="433" y="297" fill="#e2eaf4" font-size="18" text-anchor="end">HV2</text>
+<text x="562" y="297" fill="#e2eaf4" font-size="19" text-anchor="start">SCL</text>
+<path d="M445 335H550" stroke="#8b949e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="445" cy="335" r="7" fill="#8b949e"/>
+<circle cx="550" cy="335" r="7" fill="#8b949e"/>
+<text x="433" y="342" fill="#e2eaf4" font-size="18" text-anchor="end">GND</text>
+<text x="562" y="342" fill="#e2eaf4" font-size="19" text-anchor="start">GND</text>
+<path d="M170 425H498V200" stroke="#ff7b72" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="425" r="7" fill="#ff7b72"/>
+<circle cx="498" cy="200" r="7" fill="#ff7b72"/>
+<text x="158" y="432" fill="#e2eaf4" font-size="19" text-anchor="end">5V</text>
+<text x="340" y="414" fill="#ff7b72" font-size="17" text-anchor="middle">5 V to HV and VCC</text>
+<text x="222" y="36" fill="#8b949e" font-size="18" text-anchor="middle">3.3 V side</text>
+<text x="498" y="36" fill="#8b949e" font-size="18" text-anchor="middle">5 V side</text>
+<text x="360" y="496" fill="#8b949e" font-size="17" text-anchor="middle">Unplug the USB cable before you wire it</text>
+</svg>

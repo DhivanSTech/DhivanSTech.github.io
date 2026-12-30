@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" role="img" aria-label="Drawing of the Tools menu with three lines to change: USB CDC On Boot, Enabled. Flash Size, 16MB. PSRAM, OPI PSRAM" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="330" rx="12" fill="#0d1117"/>
+<text x="24" y="32" fill="#8b949e" font-size="17">File</text><text x="74" y="32" fill="#8b949e" font-size="17">Edit</text><text x="126" y="32" fill="#8b949e" font-size="17">Sketch</text><rect x="190" y="10" width="66" height="32" rx="6" fill="#1f6feb"/><text x="223" y="32" fill="#fff" font-size="17" font-weight="bold" text-anchor="middle">Tools</text>
+<rect x="16" y="48" width="488" height="266" rx="8" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="40" y="87" fill="#8b949e" font-size="18">Board</text><text x="480" y="87" fill="#8b949e" font-size="18" text-anchor="end">ESP32S3 Dev Module</text>
+<text x="40" y="136" fill="#8b949e" font-size="18">Port</text><text x="480" y="136" fill="#8b949e" font-size="18" text-anchor="end">the one that appeared</text>
+<rect x="24" y="158" width="472" height="42" rx="8" fill="#23301f" stroke="#6be675" stroke-width="2"/>
+<text x="40" y="185" fill="#e2eaf4" font-size="18">USB CDC On Boot</text><text x="480" y="185" fill="#6be675" font-size="18" text-anchor="end" font-weight="bold">Enabled</text>
+<rect x="24" y="207" width="472" height="42" rx="8" fill="#23301f" stroke="#6be675" stroke-width="2"/>
+<text x="40" y="234" fill="#e2eaf4" font-size="18">Flash Size</text><text x="480" y="234" fill="#6be675" font-size="18" text-anchor="end" font-weight="bold">16MB (128Mb)</text>
+<rect x="24" y="256" width="472" height="42" rx="8" fill="#23301f" stroke="#6be675" stroke-width="2"/>
+<text x="40" y="283" fill="#e2eaf4" font-size="18">PSRAM</text><text x="480" y="283" fill="#6be675" font-size="18" text-anchor="end" font-weight="bold">OPI PSRAM</text>
+</svg>

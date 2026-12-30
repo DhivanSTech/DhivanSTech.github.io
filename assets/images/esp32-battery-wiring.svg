@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 900" role="img" aria-label="Battery to B+ and B- on the TP4056, OUT+ through a switch to IN+ on the 5 V booster, OUT- to IN-, booster VOUT+ to 5V on the ESP32, VOUT- to GND" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="900" rx="12" fill="#0d1117"/>
+<path d="M140 235V105H249" stroke="#ff7b72" stroke-width="6" fill="none"/><path d="M380 235V105H271" stroke="#8b949e" stroke-width="6" fill="none"/><path d="M249 68V142" stroke="#ff7b72" stroke-width="5"/><path d="M271 86V124" stroke="#8b949e" stroke-width="11"/><text x="260" y="44" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle">Battery</text><text x="260" y="176" fill="#8b949e" font-size="18" text-anchor="middle">one 3.7 V lithium cell</text>
+<text x="222" y="88" fill="#e2eaf4" font-size="20" text-anchor="middle">+</text>
+<text x="300" y="88" fill="#e2eaf4" font-size="20" text-anchor="middle">&#8722;</text>
+<rect x="60" y="235" width="400" height="165" rx="12" fill="#10253f" stroke="#2f6fb0" stroke-width="2"/><text x="260" y="317.5" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle">TP4056 charger</text>
+<text x="260" y="343.5" fill="#8b949e" font-size="18" text-anchor="middle">USB-C goes in here to charge</text>
+<rect x="60" y="500" width="400" height="165" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/><text x="260" y="582.5" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle">5 V booster</text>
+<text x="260" y="608.5" fill="#8b949e" font-size="18" text-anchor="middle">makes 5 V from the battery</text>
+<rect x="60" y="745" width="400" height="125" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/><text x="260" y="816.5" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle">ESP32</text>
+<circle cx="140" cy="235" r="8" fill="#ff7b72"/>
+<text x="140" y="265" fill="#e2eaf4" font-size="20" text-anchor="middle">B+</text>
+<circle cx="380" cy="235" r="8" fill="#8b949e"/>
+<text x="380" y="265" fill="#e2eaf4" font-size="20" text-anchor="middle">B&#8722;</text>
+<path d="M140 400V419.0M140 481.0V500" stroke="#ff7b72" stroke-width="6"/><path d="M143 468.0L172 426.0" stroke="#ff7b72" stroke-width="5" stroke-linecap="round"/><circle cx="140" cy="426.0" r="7" fill="#0d1117" stroke="#ff7b72" stroke-width="4"/><circle cx="140" cy="474.0" r="7" fill="#0d1117" stroke="#ff7b72" stroke-width="4"/><text x="192" y="457.0" fill="#e2eaf4" font-size="20">on/off switch</text>
+<path d="M380 400V500" stroke="#8b949e" stroke-width="6"/>
+<circle cx="140" cy="400" r="8" fill="#ff7b72"/>
+<circle cx="140" cy="500" r="8" fill="#ff7b72"/>
+<text x="140" y="382" fill="#e2eaf4" font-size="20" text-anchor="middle">OUT+</text>
+<text x="140" y="530" fill="#e2eaf4" font-size="20" text-anchor="middle">IN+</text>
+<circle cx="380" cy="400" r="8" fill="#8b949e"/>
+<circle cx="380" cy="500" r="8" fill="#8b949e"/>
+<text x="380" y="382" fill="#e2eaf4" font-size="20" text-anchor="middle">OUT&#8722;</text>
+<text x="380" y="530" fill="#e2eaf4" font-size="20" text-anchor="middle">IN&#8722;</text>
+<path d="M140 665V745" stroke="#ff7b72" stroke-width="6"/>
+<path d="M380 665V745" stroke="#8b949e" stroke-width="6"/>
+<circle cx="140" cy="665" r="8" fill="#ff7b72"/>
+<circle cx="140" cy="745" r="8" fill="#ff7b72"/>
+<text x="140" y="647" fill="#e2eaf4" font-size="20" text-anchor="middle">VOUT+</text>
+<text x="140" y="775" fill="#e2eaf4" font-size="20" text-anchor="middle">5V</text>
+<circle cx="380" cy="665" r="8" fill="#8b949e"/>
+<circle cx="380" cy="745" r="8" fill="#8b949e"/>
+<text x="380" y="647" fill="#e2eaf4" font-size="20" text-anchor="middle">VOUT&#8722;</text>
+<text x="380" y="775" fill="#e2eaf4" font-size="20" text-anchor="middle">GND</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 638" role="img" aria-label="Screen 1: SCL to D22, SDA to D21, GND to the breadboard − row, VCC to the breadboard + row. Screen 2: SDA to D26, SCL to D27, GND to the breadboard − row, VCC to the breadboard + row. Breadboard (edge rows): + row to 3V3, − row to GND" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" width="520" height="638" rx="12" fill="#0d1117"/>
+<rect x="10" y="534" width="500" height="74" rx="10" fill="#dfe5ec"/><rect x="40" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="58" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="76" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="94" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="112" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="130" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="148" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="166" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="184" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="202" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="220" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="238" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="256" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="274" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="292" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="310" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="328" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="346" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="364" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="382" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="400" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="418" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="436" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="454" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="472" y="555" width="6" height="6" rx="1" fill="#6e7681"/><rect x="40" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="58" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="76" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="94" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="112" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="130" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="148" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="166" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="184" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="202" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="220" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="238" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="256" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="274" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="292" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="310" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="328" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="346" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="364" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="382" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="400" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="418" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="436" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="454" y="581" width="6" height="6" rx="1" fill="#6e7681"/><rect x="472" y="581" width="6" height="6" rx="1" fill="#6e7681"/><text x="24" y="565" fill="#c0392b" font-size="20" text-anchor="middle" font-weight="bold">+</text><text x="24" y="591" fill="#1f5fbf" font-size="20" text-anchor="middle" font-weight="bold">−</text><text x="260" y="628" fill="#8b949e" font-size="15" text-anchor="middle">Breadboard (edge rows)</text>
+<rect x="190" y="40" width="140" height="462" rx="10" fill="#1c2430" stroke="#8b949e" stroke-width="2"/>
+<text x="260" y="30" fill="#e2eaf4" font-size="16" text-anchor="middle" font-weight="bold">ESP32 board</text>
+<rect x="236" y="490" width="48" height="24" rx="6" fill="#8b949e"/>
+<text x="260" y="482" fill="#8b949e" font-size="14" text-anchor="middle">USB</text>
+<rect x="410" y="57" width="100" height="175" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="460" y="79" fill="#e2eaf4" font-size="16" text-anchor="middle" font-weight="bold">Screen 1</text>
+<path d="M485 232V584" fill="none" stroke="#aab2bd" stroke-width="6" stroke-linejoin="round" data-from="SCREEN.GND" data-to="ESP32.GND"/>
+<circle cx="485" cy="232" r="6" fill="#aab2bd" data-pin="SCREEN.GND"/>
+<circle cx="485" cy="584" r="6" fill="#aab2bd" data-pin="ESP32.GND"/>
+<text x="485" y="222" fill="#e2eaf4" font-size="15" text-anchor="middle">GND</text>
+<path d="M435 232V558" fill="none" stroke="#ffa94d" stroke-width="6" stroke-linejoin="round" data-from="SCREEN.VCC" data-to="ESP32.3V3"/>
+<circle cx="435" cy="232" r="6" fill="#ffa94d" data-pin="SCREEN.VCC"/>
+<circle cx="435" cy="558" r="6" fill="#ffa94d" data-pin="ESP32.3V3"/>
+<text x="435" y="222" fill="#e2eaf4" font-size="15" text-anchor="middle">VCC</text>
+<path d="M410 105H330" fill="none" stroke="#56d364" stroke-width="6" stroke-linejoin="round" data-from="SCREEN.SCL" data-to="ESP32.GPIO22"/>
+<circle cx="410" cy="105" r="6" fill="#56d364" data-pin="SCREEN.SCL"/>
+<circle cx="330" cy="105" r="6" fill="#56d364" data-pin="ESP32.GPIO22"/>
+<text x="420" y="111" fill="#e2eaf4" font-size="17" text-anchor="start">SCL</text>
+<path d="M410 186H330" fill="none" stroke="#e3b341" stroke-width="6" stroke-linejoin="round" data-from="SCREEN.SDA" data-to="ESP32.GPIO21"/>
+<circle cx="410" cy="186" r="6" fill="#e3b341" data-pin="SCREEN.SDA"/>
+<circle cx="330" cy="186" r="6" fill="#e3b341" data-pin="ESP32.GPIO21"/>
+<text x="420" y="192" fill="#e2eaf4" font-size="17" text-anchor="start">SDA</text>
+<rect x="10" y="146" width="100" height="221" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/><rect x="22" y="196" width="76" height="46" rx="4" fill="#05070a" stroke="#8b949e" stroke-width="2"/><g transform="translate(60 220)" fill="#79c0ff"><circle r="15"/></g>
+<text x="60" y="168" fill="#e2eaf4" font-size="16" text-anchor="middle" font-weight="bold">Screen 2</text>
+<path d="M35 367V584" fill="none" stroke="#aab2bd" stroke-width="6" stroke-linejoin="round" data-from="SCREEN2.GND" data-to="ESP32.GND"/>
+<circle cx="35" cy="367" r="6" fill="#aab2bd" data-pin="SCREEN2.GND"/>
+<circle cx="35" cy="584" r="6" fill="#aab2bd" data-pin="ESP32.GND"/>
+<text x="35" y="357" fill="#e2eaf4" font-size="15" text-anchor="middle">GND</text>
+<path d="M85 367V558" fill="none" stroke="#ffa94d" stroke-width="6" stroke-linejoin="round" data-from="SCREEN2.VCC" data-to="ESP32.3V3"/>
+<circle cx="85" cy="367" r="6" fill="#ffa94d" data-pin="SCREEN2.VCC"/>
+<circle cx="85" cy="558" r="6" fill="#ffa94d" data-pin="ESP32.3V3"/>
+<text x="85" y="357" fill="#e2eaf4" font-size="15" text-anchor="middle">VCC</text>
+<path d="M110 321H190" fill="none" stroke="#79c0ff" stroke-width="6" stroke-linejoin="round" data-from="SCREEN2.SCL" data-to="ESP32.GPIO27"/>
+<circle cx="110" cy="321" r="6" fill="#79c0ff" data-pin="SCREEN2.SCL"/>
+<circle cx="190" cy="321" r="6" fill="#79c0ff" data-pin="ESP32.GPIO27"/>
+<text x="100" y="327" fill="#e2eaf4" font-size="17" text-anchor="end">SCL</text>
+<path d="M110 294H190" fill="none" stroke="#d2a8ff" stroke-width="6" stroke-linejoin="round" data-from="SCREEN2.SDA" data-to="ESP32.GPIO26"/>
+<circle cx="110" cy="294" r="6" fill="#d2a8ff" data-pin="SCREEN2.SDA"/>
+<circle cx="190" cy="294" r="6" fill="#d2a8ff" data-pin="ESP32.GPIO26"/>
+<text x="100" y="300" fill="#e2eaf4" font-size="17" text-anchor="end">SDA</text>
+<path d="M330 456H348V558" fill="none" stroke="#ffa94d" stroke-width="6" stroke-linejoin="round" data-from="ESP32.3V3" data-to="ESP32.3V3"/>
+<circle cx="330" cy="456" r="6" fill="#ffa94d" data-pin="ESP32.3V3"/>
+<circle cx="348" cy="558" r="6" fill="#ffa94d" data-pin="ESP32.3V3"/>
+<path d="M190 429H146V584" fill="none" stroke="#aab2bd" stroke-width="6" stroke-linejoin="round" data-from="ESP32.GND" data-to="ESP32.GND"/>
+<circle cx="190" cy="429" r="6" fill="#aab2bd" data-pin="ESP32.GND"/>
+<circle cx="146" cy="584" r="6" fill="#aab2bd" data-pin="ESP32.GND"/>
+<text x="202" y="84" fill="#6e7681" font-size="14" text-anchor="start">EN</text>
+<text x="202" y="111" fill="#6e7681" font-size="14" text-anchor="start">VP</text>
+<text x="202" y="138" fill="#6e7681" font-size="14" text-anchor="start">VN</text>
+<text x="202" y="165" fill="#6e7681" font-size="14" text-anchor="start">D34</text>
+<text x="202" y="192" fill="#6e7681" font-size="14" text-anchor="start">D35</text>
+<text x="202" y="219" fill="#6e7681" font-size="14" text-anchor="start">D32</text>
+<text x="202" y="246" fill="#6e7681" font-size="14" text-anchor="start">D33</text>
+<text x="202" y="273" fill="#6e7681" font-size="14" text-anchor="start">D25</text>
+<text x="202" y="300" fill="#e2eaf4" font-size="17" text-anchor="start" font-weight="bold">D26</text>
+<text x="202" y="327" fill="#e2eaf4" font-size="17" text-anchor="start" font-weight="bold">D27</text>
+<text x="202" y="354" fill="#6e7681" font-size="14" text-anchor="start">D14</text>
+<text x="202" y="381" fill="#6e7681" font-size="14" text-anchor="start">D12</text>
+<text x="202" y="408" fill="#6e7681" font-size="14" text-anchor="start">D13</text>
+<text x="202" y="435" fill="#e2eaf4" font-size="17" text-anchor="start" font-weight="bold">GND</text>
+<text x="202" y="462" fill="#6e7681" font-size="14" text-anchor="start">VIN</text>
+<text x="318" y="84" fill="#6e7681" font-size="14" text-anchor="end">D23</text>
+<text x="318" y="111" fill="#e2eaf4" font-size="17" text-anchor="end" font-weight="bold">D22</text>
+<text x="318" y="138" fill="#6e7681" font-size="14" text-anchor="end">TX0</text>
+<text x="318" y="165" fill="#6e7681" font-size="14" text-anchor="end">RX0</text>
+<text x="318" y="192" fill="#e2eaf4" font-size="17" text-anchor="end" font-weight="bold">D21</text>
+<text x="318" y="219" fill="#6e7681" font-size="14" text-anchor="end">D19</text>
+<text x="318" y="246" fill="#6e7681" font-size="14" text-anchor="end">D18</text>
+<text x="318" y="273" fill="#6e7681" font-size="14" text-anchor="end">D5</text>
+<text x="318" y="300" fill="#6e7681" font-size="14" text-anchor="end">D17</text>
+<text x="318" y="327" fill="#6e7681" font-size="14" text-anchor="end">D16</text>
+<text x="318" y="354" fill="#6e7681" font-size="14" text-anchor="end">D4</text>
+<text x="318" y="381" fill="#6e7681" font-size="14" text-anchor="end">D2</text>
+<text x="318" y="408" fill="#6e7681" font-size="14" text-anchor="end">D15</text>
+<text x="318" y="435" fill="#6e7681" font-size="14" text-anchor="end">GND</text>
+<text x="318" y="462" fill="#e2eaf4" font-size="17" text-anchor="end" font-weight="bold">3V3</text>
+</svg>

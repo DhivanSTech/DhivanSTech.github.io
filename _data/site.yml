@@ -1,0 +1,11 @@
+brand:
+  name: DhivanSTech
+  short_name: DST
+  amazon_fulfilment_note: "Orders, fulfilment, and returns are handled by Amazon."
+
+newsletter:
+  enabled: false
+  action_url: ""
+  email_field: "email"
+  title: "Bench notes by email"
+  description: "Short updates when a build log, buying guide, or tested product note ships."

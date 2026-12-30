@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 800" role="img" aria-label="ESP32 to a 16 LED ring: 5V to 5V, GND to GND, GPIO 13 through a 330 ohm resistor to DIN. ESP32 to a KY-040 knob: 3V3 to plus, GND to GND, GPIO 18 to CLK, GPIO 19 to DT and GPIO 21 to SW" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="800" rx="12" fill="#0d1117"/>
+<rect x="50" y="30" width="420" height="150" rx="12" fill="#10253f" stroke="#2f6fb0" stroke-width="2"/><text x="260" y="0" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle"></text>
+<text x="300" y="100" fill="#e2eaf4" font-size="24" text-anchor="start">WS2812B ring</text>
+<text x="300" y="126" fill="#8b949e" font-size="18" text-anchor="start">16 LEDs</text>
+<rect x="50" y="330" width="420" height="150" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/><text x="260" y="414" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle">ESP32</text>
+<text x="260" y="440" fill="#8b949e" font-size="18" text-anchor="middle">powered by USB</text>
+<rect x="50" y="620" width="420" height="140" rx="12" fill="#10253f" stroke="#2f6fb0" stroke-width="2"/><text x="260" y="0" fill="#e2eaf4" font-size="26" font-weight="bold" text-anchor="middle"></text>
+<circle cx="236.0" cy="97.0" r="7" fill="#ff5f56"/>
+<circle cx="232.5" cy="114.6" r="7" fill="#ff8a4d"/>
+<circle cx="222.5" cy="129.5" r="7" fill="#ffa94d"/>
+<circle cx="207.6" cy="139.5" r="7" fill="#ffd43b"/>
+<circle cx="190.0" cy="143.0" r="7" fill="#ffe066"/>
+<circle cx="172.4" cy="139.5" r="7" fill="#a9e34b"/>
+<circle cx="157.5" cy="129.5" r="7" fill="#69db7c"/>
+<circle cx="147.5" cy="114.6" r="7" fill="#38d9a9"/>
+<circle cx="144.0" cy="97.0" r="7" fill="#3bc9db"/>
+<circle cx="147.5" cy="79.4" r="7" fill="#4dabf7"/>
+<circle cx="157.5" cy="64.5" r="7" fill="#5c7cfa"/>
+<circle cx="172.4" cy="54.5" r="7" fill="#748ffc"/>
+<circle cx="190.0" cy="51.0" r="7" fill="#9775fa"/>
+<circle cx="207.6" cy="54.5" r="7" fill="#da77f2"/>
+<circle cx="222.5" cy="64.5" r="7" fill="#f783ac"/>
+<circle cx="232.5" cy="79.4" r="7" fill="#ff6b81"/>
+<path d="M120 180V330" stroke="#ff7b72" stroke-width="6"/>
+<circle cx="120" cy="180" r="8" fill="#ff7b72"/>
+<circle cx="120" cy="330" r="8" fill="#ff7b72"/>
+<text x="134" y="205" fill="#e2eaf4" font-size="18" text-anchor="start">5V</text>
+<text x="120" y="360" fill="#e2eaf4" font-size="18" text-anchor="middle">5V</text>
+<path d="M260 180V330" stroke="#8b949e" stroke-width="6"/>
+<circle cx="260" cy="180" r="8" fill="#8b949e"/>
+<circle cx="260" cy="330" r="8" fill="#8b949e"/>
+<text x="274" y="205" fill="#e2eaf4" font-size="18" text-anchor="start">GND</text>
+<text x="260" y="360" fill="#e2eaf4" font-size="18" text-anchor="middle">GND</text>
+<path d="M400 180V330" stroke="#56d364" stroke-width="6"/>
+<circle cx="400" cy="180" r="8" fill="#56d364"/>
+<circle cx="400" cy="330" r="8" fill="#56d364"/>
+<text x="414" y="205" fill="#e2eaf4" font-size="18" text-anchor="start">DIN</text>
+<text x="400" y="360" fill="#e2eaf4" font-size="18" text-anchor="middle">GPIO 13</text>
+<rect x="388" y="222" width="24" height="62" fill="#0d1117" stroke="#56d364" stroke-width="4"/>
+<text x="376" y="259" fill="#e2eaf4" font-size="18" text-anchor="end">330 &#937;</text>
+<path d="M90 480V620" stroke="#ff7b72" stroke-width="6"/>
+<circle cx="90" cy="480" r="8" fill="#ff7b72"/>
+<circle cx="90" cy="620" r="8" fill="#ff7b72"/>
+<text x="90" y="466" fill="#e2eaf4" font-size="17" text-anchor="middle">3V3</text>
+<text x="90" y="652" fill="#e2eaf4" font-size="17" text-anchor="middle">+</text>
+<path d="M175 480V620" stroke="#8b949e" stroke-width="6"/>
+<circle cx="175" cy="480" r="8" fill="#8b949e"/>
+<circle cx="175" cy="620" r="8" fill="#8b949e"/>
+<text x="175" y="466" fill="#e2eaf4" font-size="17" text-anchor="middle">GND</text>
+<text x="175" y="652" fill="#e2eaf4" font-size="17" text-anchor="middle">GND</text>
+<path d="M260 480V620" stroke="#e3b341" stroke-width="6"/>
+<circle cx="260" cy="480" r="8" fill="#e3b341"/>
+<circle cx="260" cy="620" r="8" fill="#e3b341"/>
+<text x="260" y="466" fill="#e2eaf4" font-size="17" text-anchor="middle">GPIO 18</text>
+<text x="260" y="652" fill="#e2eaf4" font-size="17" text-anchor="middle">CLK</text>
+<path d="M345 480V620" stroke="#d2a8ff" stroke-width="6"/>
+<circle cx="345" cy="480" r="8" fill="#d2a8ff"/>
+<circle cx="345" cy="620" r="8" fill="#d2a8ff"/>
+<text x="345" y="466" fill="#e2eaf4" font-size="17" text-anchor="middle">GPIO 19</text>
+<text x="345" y="652" fill="#e2eaf4" font-size="17" text-anchor="middle">DT</text>
+<path d="M430 480V620" stroke="#79c0ff" stroke-width="6"/>
+<circle cx="430" cy="480" r="8" fill="#79c0ff"/>
+<circle cx="430" cy="620" r="8" fill="#79c0ff"/>
+<text x="430" y="466" fill="#e2eaf4" font-size="17" text-anchor="middle">GPIO 21</text>
+<text x="430" y="652" fill="#e2eaf4" font-size="17" text-anchor="middle">SW</text>
+<text x="260" y="700" fill="#e2eaf4" font-size="24" text-anchor="middle">KY-040 knob</text>
+<text x="260" y="728" fill="#8b949e" font-size="18" text-anchor="middle">turn it or press it</text>
+</svg>

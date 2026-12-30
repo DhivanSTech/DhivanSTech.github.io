@@ -1,0 +1,95 @@
+{
+  "synced_at": "2026-12-30T15:17:22+00:00",
+  "best_sellers": [
+    "B0DJPZHZ1X",
+    "B0DLYTCS3J",
+    "B0DJPYB5N8",
+    "B0DRW4XDNF",
+    "B0HTVQNYYT",
+    "B07WYQHCY5",
+    "B0DMV1DTR3",
+    "B0DRW4GLJM",
+    "B0DKLQDN4D",
+    "B0DLYXPZ17",
+    "B0F2ZFMPR6",
+    "B0F2ZD243Y"
+  ],
+  "bought_together": {
+    "B0CW3JCDRH": [
+      "B0D1VW5D94",
+      "B0D1VW8W52",
+      "B0D1VWBT25"
+    ],
+    "B0D1VVTHKN": [
+      "B0D1VW8W52",
+      "B0D1VWBFRC"
+    ],
+    "B0D1VW5D94": [
+      "B0CW3JCDRH"
+    ],
+    "B0D1VW8W52": [
+      "B0D1VX8RHV",
+      "B0CW3JCDRH",
+      "B0D1VVTHKN"
+    ],
+    "B0D1VWBFRC": [
+      "B0D1VVTHKN"
+    ],
+    "B0D1VWBT25": [
+      "B0CW3JCDRH"
+    ],
+    "B0D1VX8RHV": [
+      "B0D1VW8W52"
+    ],
+    "B0DFKNT4RG": [
+      "B0DJPZHZ1X"
+    ],
+    "B0DJPZHZ1X": [
+      "B0DLYTCS3J",
+      "B0DFKNT4RG",
+      "B0DLYXPZ17",
+      "B0F2ZFMPR6"
+    ],
+    "B0DLYTCS3J": [
+      "B0DJPZHZ1X",
+      "B0DLYXPZ17"
+    ],
+    "B0DLYXPZ17": [
+      "B0DLYTCS3J",
+      "B0DJPZHZ1X"
+    ],
+    "B0F2ZFMPR6": [
+      "B0DJPZHZ1X"
+    ]
+  },
+  "offers": [
+    {
+      "percent_off": 10.0,
+      "min_qty": 1,
+      "buy": [
+        "B0DJPZHZ1X",
+        "B0HDZX3ML2"
+      ],
+      "save_on": [
+        "B0F2ZFMPR6"
+      ],
+      "ends": "2027-01-14"
+    },
+    {
+      "percent_off": 5.0,
+      "min_qty": 2,
+      "buy": [
+        "B0DJPZHZ1X",
+        "B0DBGPD14M"
+      ],
+      "save_on": [
+        "B0DJPZHZ1X",
+        "B0DBGPD14M"
+      ],
+      "ends": "2027-01-14"
+    }
+  ],
+  "coming_back": {
+    "B0HTVQNYYT": "soon"
+  }
+}

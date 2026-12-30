@@ -1,0 +1,4 @@
+{%- comment -%} The build video, once the guide has a video_id (the YouTube ID). Nothing until then. {%- endcomment -%}
+{%- if page.video_id and page.video_id != "" -%}
+<iframe src="https://www.youtube-nocookie.com/embed/{{ page.video_id }}" title="Build video: {{ page.title | escape }}" loading="lazy" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0"></iframe>
+{%- endif -%}

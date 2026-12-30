@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" role="img" aria-label="M6 is the thread width, the key size is the width of the hole from flat to flat" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="400" rx="12" fill="#0d1117"/>
+<rect x="70" y="110" width="120" height="70" rx="6" fill="#c9d1d9" stroke="none" stroke-width="2" />
+<rect x="100" y="180" width="60" height="130" rx="0" fill="#8b949e" stroke="none" stroke-width="2" />
+<path d="M100 192L160 199" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 206L160 213" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 220L160 227" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 234L160 241" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 248L160 255" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 262L160 269" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 276L160 283" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 290L160 297" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 304L160 311" stroke="#484f58" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62 338L98 338" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M98 338L84.3 346.2" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M98 338L84.3 329.8" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M198 338L162 338" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M162 338L175.7 329.8" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M162 338L175.7 346.2" stroke="#e3b341" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="130" y="374" fill="#e3b341" font-size="22" text-anchor="middle">M6 = 6 mm</text>
+<text x="130" y="84" fill="#8b949e" font-size="18" text-anchor="middle">bolt from the side</text>
+<circle cx="370" cy="190" r="80" fill="#c9d1d9"/>
+<polygon points="410.0,213.1 370.0,236.2 330.0,213.1 330.0,166.9 370.0,143.8 410.0,166.9" fill="#0d1117"/>
+<path d="M330 190V330M410 190V330" stroke="#56d364" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M350 320L332 320" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M332 320L345.7 311.8" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M332 320L345.7 328.2" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M390 320L408 320" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M408 320L394.3 328.2" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M408 320L394.3 311.8" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M340 320H400" stroke="#56d364" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="370" y="374" fill="#56d364" font-size="22" text-anchor="middle">key = 5 mm</text>
+<text x="370" y="84" fill="#8b949e" font-size="18" text-anchor="middle">bolt from the top</text>
+</svg>
