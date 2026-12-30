@@ -236,6 +236,80 @@ blockquote {
   padding: 0.5rem 1rem;
 }
 
+// Guide videos: upright (9:16), our own picture until Play is pressed
+.build-videos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.build-video {
+  margin: 0;
+  max-width: 100%;
+  width: 300px;
+
+  figcaption {
+    color: #8b949e;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+  }
+}
+
+.build-video-box {
+  aspect-ratio: 9 / 16;
+  background: #0a0d13;
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  border-radius: 8px;
+  box-sizing: border-box;
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 100%;
+
+  img {
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+button.build-video-box {
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 3px solid #00e5ff;
+    outline-offset: 3px;
+  }
+
+  &:hover .build-video-play {
+    background: #ffffff;
+  }
+}
+
+.build-video-play {
+  align-items: center;
+  background: #00e5ff;
+  border-radius: 50%;
+  color: #0a0d13;
+  display: flex;
+  height: 64px;
+  justify-content: center;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+}
+
+@media (max-width: 640px) {
+  .build-videos {
+    justify-content: center;
+  }
+}
+
 // Prose content (posts, about/guides intro) — lede paragraph,
 // cyan list markers, and a closing callout card after the sign-off "---"
 .post-content,

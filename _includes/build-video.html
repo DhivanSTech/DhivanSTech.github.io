@@ -1,4 +1,49 @@
-{%- comment -%} The build video, once the guide has a video_id (the YouTube ID). Nothing until then. {%- endcomment -%}
-{%- if page.video_id and page.video_id != "" -%}
-<iframe src="https://www.youtube-nocookie.com/embed/{{ page.video_id }}" title="Build video: {{ page.title | escape }}" loading="lazy" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0"></iframe>
+{%- comment -%}
+  The guide's upright videos, from `videos` in its front matter. Nothing until
+  there is one. Only our own picture shows at first: nothing loads from YouTube
+  until Play is pressed (the privacy page says so, keep it true).
+  Picture and length: scripts/video_poster.py.
+{%- endcomment -%}
+{%- if page.videos and page.videos.size > 0 -%}
+<div class="build-videos">
+{%- for video in page.videos -%}
+{%- capture poster -%}/assets/images/video-{{ video.id }}.jpg{%- endcapture -%}
+{%- assign minutes = video.seconds | divided_by: 60 -%}
+{%- assign seconds = video.seconds | modulo: 60 -%}
+<figure class="build-video">
+<button type="button" class="build-video-box" data-video="{{ video.id }}" data-title="{{ video.title | escape }}" aria-label="Play video: {{ video.title | escape }}">
+<img src="{{ poster | relative_url }}" alt="" width="540" height="960" loading="lazy" decoding="async">
+<span class="build-video-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+</button>
+<noscript><a href="https://www.youtube.com/watch?v={{ video.id }}">Watch on YouTube</a></noscript>
+<figcaption>{{ video.title | escape }} ({{ minutes }}:{% if seconds < 10 %}0{% endif %}{{ seconds }}). Pressing play loads it from YouTube. <a href="{{ '/privacy/' | relative_url }}">Privacy</a></figcaption>
+</figure>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": {{ video.title | jsonify }},
+  "description": {{ video.description | jsonify }},
+  "thumbnailUrl": {{ poster | absolute_url | jsonify }},
+  "uploadDate": {{ video.published | jsonify }},
+  "duration": "PT{{ minutes }}M{{ seconds }}S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/{{ video.id }}"
+}
+</script>
+{%- endfor -%}
+</div>
+<script>
+  document.querySelectorAll(".build-video-box").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var frame = document.createElement("iframe");
+      frame.className = "build-video-box";
+      frame.title = "Video: " + button.dataset.title;
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.src = "https://www.youtube-nocookie.com/embed/" + button.dataset.video + "?autoplay=1&playsinline=1&rel=0";
+      button.replaceWith(frame);
+      frame.focus();
+    });
+  });
+</script>
 {%- endif -%}

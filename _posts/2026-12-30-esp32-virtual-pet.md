@@ -7,7 +7,7 @@ permalink: /guides/esp32-virtual-pet/
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, oled, rotary-encoder, virtual-pet]
-video_id: ""      # YouTube ID, once the video is up
+videos: []        # its YouTube videos, once public (see esp32-desk-buddy)
 products:
   - B0DJPZHZ1X
   - B0DJPYB5N8

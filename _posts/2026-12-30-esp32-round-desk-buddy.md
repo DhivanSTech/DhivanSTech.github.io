@@ -7,7 +7,7 @@ permalink: /guides/esp32-round-desk-buddy/
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, round-display, study, desk]
-video_id: ""      # YouTube ID, once the video is up
+videos: []        # its YouTube videos, once public (see esp32-desk-buddy)
 products:
   - B0HTZKPYMM
   - B0DH8D9N9F

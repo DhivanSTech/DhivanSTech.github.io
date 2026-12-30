@@ -7,7 +7,12 @@ permalink: /guides/esp32-desk-buddy/
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, oled, study, desk]
-video_id: ""      # YouTube ID, once the video is up
+videos:           # public ones only; picture and seconds from scripts/video_poster.py
+  - id: KUHUGsXYZn0
+    title: "ESP32 Desk Buddy Wiring: Which Wire Goes Where"
+    description: "The whole desk buddy build in order: four wires, the code, then the box. An animation with a computer-made voice."
+    published: "2026-12-30T17:09:30+00:00"
+    seconds: 76
 products:
   - B0DJPZHZ1X
   - B0F2ZGGHVG

@@ -7,7 +7,7 @@ permalink: /guides/esp32-round-weather-clock/
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, round-display, clock, weather]
-video_id: ""      # YouTube ID, once the video is up
+videos: []        # its YouTube videos, once public (see esp32-desk-buddy)
 products:
   - B0HTZKPYMM
   - B0DH8D9N9F
