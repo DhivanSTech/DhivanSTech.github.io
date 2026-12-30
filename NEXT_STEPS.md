@@ -6,6 +6,11 @@ _Regenerate this whenever something changes — it's a snapshot, not a hand-main
 
 ## Current status
 
+The site lives in this repo, `DhivanSTech/DhivanSTech.github.io`, since 30 Dec 2026.
+The Pi sends prices and stock here, and `www` in Cloudflare points to
+`dhivanstech.github.io`. Older copies of the site's code are out of date: clone this
+one again.
+
 Domain migration, Search Console, GA4, JSON-LD and sitemap/robots are done.
 Every page has its own Google description (2026-12-28): 155 characters at most,
 plain words, product name first. New products get the first sentences of their
