@@ -4,6 +4,11 @@ title: "Make a Desk Clock That Tells You the Weather"
 description: "A little round desk clock that sets itself and tells you the weather where you live. One board, no wires, no sign-ups. Code to copy and paste."
 date: 2026-12-30
 permalink: /guides/esp32-round-weather-clock/
+project:          # its card on /go/youtube/; words are what people might search for
+  name: "Desk clock"
+  line: "Tells you the time and the weather."
+  picture: /assets/images/esp32-round-weather-clock.gif
+  words: "watch, time, forecast, temperature, rain, sun, date"
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, round-display, clock, weather]

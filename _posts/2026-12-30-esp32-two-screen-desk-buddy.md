@@ -4,6 +4,11 @@ title: "Upgrade Your Desk Buddy So You Don't Miss a Break (ESP32)"
 description: "Give your desk buddy a bigger face, so he's harder to ignore when it's break time. Push-on wires, a breadboard and code to copy and paste."
 date: 2026-12-30
 permalink: /guides/esp32-two-screen-desk-buddy/
+project:          # its card on /go/youtube/; words are what people might search for
+  name: "Two-screen desk buddy"
+  line: "A bigger face, with a screen for each eye."
+  picture: /assets/images/esp32-two-screen-desk-buddy.gif
+  words: "robot, face, eyes, blue eyes, friend, companion, pomodoro, timer, homework, revision, exam, school, water, reminder, dual"
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, oled, study, desk]

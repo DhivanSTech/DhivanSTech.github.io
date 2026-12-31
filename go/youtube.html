@@ -1,0 +1,59 @@
+---
+layout: page
+title: "Our projects"
+description: "Our electronics projects, each with a free step-by-step guide."
+permalink: /go/youtube/
+noindex: true     # only for people from our YouTube channel, so its visits count them
+sitemap: false
+---
+{%- comment -%}
+  The page our YouTube channel links to. Every guide with `project:` in its
+  front matter gets a card. Newest video first, then the ones without a video.
+{%- endcomment -%}
+{%- assign with_video = "" | split: "" -%}
+{%- assign without_video = "" | split: "" -%}
+{%- for guide in site.posts -%}
+  {%- if guide.project == nil -%}{%- continue -%}{%- endif -%}
+  {%- if guide.videos.size > 0 -%}
+    {%- assign newest = guide.videos | map: "published" | sort | last -%}
+    {%- capture key -%}{{ newest }} {{ guide.url }}{%- endcapture -%}
+    {%- assign with_video = with_video | push: key -%}
+  {%- else -%}
+    {%- assign without_video = without_video | push: guide.url -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign urls = with_video | sort | reverse | concat: without_video %}
+
+<p class="shop-intro">Tap one for its free guide.</p>
+
+<div class="project-search" role="search" hidden>
+  <label for="project-search">Which one did you see?</label>
+  <input id="project-search" type="search" placeholder="Try cat, clock or planes" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="project-list">
+  <p id="project-found" role="status"></p>
+</div>
+
+<div class="guide-list" id="project-list">
+  {%- for key in urls -%}
+  {%- assign url = key | split: " " | last -%}
+  {%- assign guide = site.posts | where: "url", url | first -%}
+  {%- capture words -%}
+    {{ guide.title }} {{ guide.description }} {{ guide.tags | join: " " }} {{ guide.project.words }}
+    {%- for video in guide.videos %} {{ video.title }}{% endfor -%}
+    {%- for asin in guide.products -%}
+      {%- assign part = site.data.catalog | where: "asin", asin | first %} {{ part.product_title }}
+    {%- endfor -%}
+  {%- endcapture %}
+  <a href="{{ guide.url | relative_url }}" class="guide-card project-card" data-name="{{ guide.project.name | escape }}" data-words="{{ words | strip_newlines | escape }}">
+    <img src="{{ guide.project.picture | relative_url }}" alt="" width="104" height="104" loading="lazy" decoding="async">
+    <div>
+      <h2>{{ guide.project.name }}</h2>
+      <p>{{ guide.project.line }}</p>
+      {% if guide.videos.size > 0 %}<span class="project-video">Guide and video</span>{% else %}<span class="project-video project-video-none">Guide, no video yet</span>{% endif %}
+    </div>
+  </a>
+  {%- endfor %}
+</div>
+
+<p><a href="/guides/">See every guide</a></p>
+
+{% include project-search.html %}

@@ -4,6 +4,11 @@ title: "Make a Round Desk Buddy That Keeps You Studying"
 description: "A little round desk buddy that times your study, cheers you on and nags you to have a drink. Tap his face when you've had it. No wires, no soldering."
 date: 2026-12-30
 permalink: /guides/esp32-round-desk-buddy/
+project:          # its card on /go/youtube/; words are what people might search for
+  name: "Round desk buddy"
+  line: "The desk buddy on a round touch screen."
+  picture: /assets/images/esp32-round-desk-buddy.gif
+  words: "robot, face, eyes, yellow eyes, friend, companion, pomodoro, timer, homework, revision, exam, school, water, reminder, touch"
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, round-display, study, desk]

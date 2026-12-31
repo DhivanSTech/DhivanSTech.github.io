@@ -1,0 +1,94 @@
+<script>
+  // Filters the project cards as people type. All on this page: nothing typed
+  // is stored or sent. (The Pagefind search on /search/ lists whole pages and
+  // doesn't forgive typos, so it can't do this.)
+  (function () {
+    var box = document.querySelector('.project-search');
+    var input = document.getElementById('project-search');
+    var found = document.getElementById('project-found');
+    var skip = ' a an and at by do for from how i in is it make my of on one our project that the thing this to video with you your ';
+
+    function split(text) {
+      return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'\u2019]/g, '')
+        .split(/[^a-z0-9]+/).filter(Boolean);
+    }
+    function single(word) {
+      if (word.length > 4 && /ies$/.test(word)) return word.slice(0, -3) + 'y';
+      return word.length > 3 && /[^s]s$/.test(word) ? word.slice(0, -1) : word;
+    }
+    // One typo in a word of 4 letters or more, two in 8 or more: a wrong,
+    // missing, extra or swapped letter.
+    function close(a, b) {
+      var allowed = a.length < 4 ? 0 : a.length < 8 ? 1 : 2;
+      if (!allowed || Math.abs(a.length - b.length) > allowed) return false;
+      var rows = [];
+      for (var i = 0; i <= a.length; i++) {
+        rows[i] = [i];
+        for (var j = 1; j <= b.length; j++) {
+          if (!i) { rows[0][j] = j; continue; }
+          var cost = a[i - 1] === b[j - 1] ? 0 : 1;
+          rows[i][j] = Math.min(rows[i - 1][j] + 1, rows[i][j - 1] + 1, rows[i - 1][j - 1] + cost);
+          if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+            rows[i][j] = Math.min(rows[i][j], rows[i - 2][j - 2] + 1);
+          }
+        }
+      }
+      return rows[a.length][b.length] <= allowed;
+    }
+
+    var cards = [].map.call(document.querySelectorAll('.project-card'), function (el) {
+      return {
+        el: el,
+        name: split(el.dataset.name).join(''),
+        words: split(el.dataset.name + ' ' + el.dataset.words).map(single)
+      };
+    });
+
+    // The cards matching the most of what was typed; null when nothing to look for.
+    function search(text) {
+      var typed = split(text);
+      var words = typed.filter(function (word) { return skip.indexOf(' ' + word + ' ') < 0; }).map(single);
+      if (!words.length) return null;
+      var joined = typed.join('');
+      var scores = cards.map(function () { return 0; });
+      words.forEach(function (word) {
+        function hits(test) {
+          return cards.map(function (card) { return card.words.some(test); });
+        }
+        var hit = hits(function (w) { return w.indexOf(word) === 0; });
+        if (hit.indexOf(true) < 0) hit = hits(function (w) { return close(word, w); });
+        hit.forEach(function (yes, i) { if (yes) scores[i]++; });
+      });
+      cards.forEach(function (card, i) { // "deskbuddy" for "Desk buddy"
+        if (joined.length > 3 && card.name.indexOf(joined) >= 0) scores[i] = words.length;
+      });
+      var best = Math.max.apply(null, scores);
+      return cards.filter(function (card, i) { return best && scores[i] >= best; });
+    }
+
+    function show() {
+      var result = search(input.value);
+      var none = result && !result.length;
+      cards.forEach(function (card) {
+        card.el.hidden = !!result && !none && result.indexOf(card) < 0;
+      });
+      found.textContent = !result ? '' : none
+        ? 'Nothing found for \u201c' + input.value.trim() + '\u201d. Here are all our projects, or '
+        : result.length + (result.length === 1 ? ' project' : ' projects') + ' found';
+      if (none) {
+        var link = document.createElement('a');
+        link.href = '/guides/';
+        link.textContent = 'see every guide';
+        found.appendChild(link);
+        found.appendChild(document.createTextNode('.'));
+      }
+    }
+
+    input.addEventListener('input', show);
+    input.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter') input.blur(); // puts a phone's keyboard away
+    });
+    box.hidden = false;
+    show(); // the browser may have kept the text on Back
+  })();
+</script>

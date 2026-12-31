@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="A ring of 16 lights in rainbow colours">
+  <rect width="200" height="200" rx="12" fill="#0a0d13"/>
+  <circle cx="100" cy="100" r="70" fill="none" stroke="#2b323d" stroke-width="28"/>
+  <circle cx="100.0" cy="30.0" r="9" fill="#ff3232"/>
+  <circle cx="126.8" cy="35.3" r="9" fill="#ff7f32"/>
+  <circle cx="149.5" cy="50.5" r="9" fill="#ffcc32"/>
+  <circle cx="164.7" cy="73.2" r="9" fill="#e5ff32"/>
+  <circle cx="170.0" cy="100.0" r="9" fill="#99ff32"/>
+  <circle cx="164.7" cy="126.8" r="9" fill="#4cff32"/>
+  <circle cx="149.5" cy="149.5" r="9" fill="#32ff66"/>
+  <circle cx="126.8" cy="164.7" r="9" fill="#32ffb2"/>
+  <circle cx="100.0" cy="170.0" r="9" fill="#32feff"/>
+  <circle cx="73.2" cy="164.7" r="9" fill="#32b2ff"/>
+  <circle cx="50.5" cy="149.5" r="9" fill="#3265ff"/>
+  <circle cx="35.3" cy="126.8" r="9" fill="#4c32ff"/>
+  <circle cx="30.0" cy="100.0" r="9" fill="#9832ff"/>
+  <circle cx="35.3" cy="73.2" r="9" fill="#e532ff"/>
+  <circle cx="50.5" cy="50.5" r="9" fill="#ff32cb"/>
+  <circle cx="73.2" cy="35.3" r="9" fill="#ff327f"/>
+</svg>

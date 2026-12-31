@@ -3,7 +3,7 @@
 
   {%- include head.html -%}
 
-  <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
+  <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}{% if page.noindex %} data-pagefind-ignore="all"{% endif %}>
 
     <!-- Mobile hamburger toggle -->
     <button class="hamburger" id="hamburger" aria-label="Toggle navigation">

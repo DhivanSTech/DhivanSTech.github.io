@@ -5,6 +5,11 @@ description: "Make a mood light with an ESP32, an LED ring and a knob. Turn it f
 date: 2026-12-28
 permalink: /guides/esp32-mood-light/
 redirect_from: /projects/2026-06-20-esp32-rotary-rgb-mood-ring/
+project:          # its card on /go/youtube/; words are what people might search for
+  name: "Mood light"
+  line: "A ring of light. Turn the knob to change colour."
+  picture: /assets/images/esp32-mood-light.svg
+  words: "lamp, night light, rgb, rainbow, colours, glow, strip, neopixel"
 guide_topic: "ESP32 and LEDs"
 categories: [guides]
 tags: [esp32, ws2812b, led, rotary-encoder]

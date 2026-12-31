@@ -28,6 +28,7 @@ Category rules live in `_data/categories.yml`.
 - `shop.md` supports category/spec facets from `_data/facets.yml`, stock filtering, and compare buttons.
 - `_bundles/` pages render curated kits from ASIN references with live price and stock data.
 - Guides are `_posts/*.md`. `guide_topic:` puts them in a section on `/guides/`; `products:` (ASIN list) shows the parts and links back from each product.
+- `/go/youtube/` is the project list our YouTube channel links to, with its own search. A guide with `project:` in its front matter gets a card. It's kept out of Google and the site search.
 - Guides can use `series:` for series navigation and `tags:` for `/tags/` topic browsing.
 - Product pages can use `related: [ASIN, ...]` to show "Pairs well with" recommendations.
 - Pagefind search is generated during the GitHub Pages workflow and appears on `/shop/` and `/search/`.

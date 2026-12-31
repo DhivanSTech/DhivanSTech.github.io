@@ -4,6 +4,11 @@ title: "Make a Room Humidity Sensor (ESP32)"
 description: "A little screen that shows how warm and how damp a room is, and says so when it's too damp. Works without Wi-Fi, or shows on your phone too."
 date: 2026-12-30
 permalink: /guides/esp32-humidity-sensor/
+project:          # its card on /go/youtube/; words are what people might search for
+  name: "Humidity sensor"
+  line: "Says when a room is too damp."
+  picture: /assets/images/esp32-humidity-sensor.gif
+  words: "thermometer, hygrometer, weather, mould, mold, moisture, wet windows, condensation, washing, heat, hot, cold, home assistant"
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, oled, dht22, humidity, temperature, damp]

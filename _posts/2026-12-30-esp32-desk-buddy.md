@@ -4,6 +4,11 @@ title: "Make a Desk Buddy That Keeps You Studying (ESP32)"
 description: "A little desk buddy that times your study, cheers you on and tells you when to stop and have a drink. 4 push-on wires and code to copy and paste."
 date: 2026-12-30
 permalink: /guides/esp32-desk-buddy/
+project:          # its card on /go/youtube/; words are what people might search for
+  name: "Desk buddy"
+  line: "Times your study and tells you to take a break."
+  picture: /assets/images/esp32-desk-buddy.gif
+  words: "robot, face, eyes, blue eyes, friend, companion, pomodoro, timer, homework, revision, exam, school, water, reminder"
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, oled, study, desk]

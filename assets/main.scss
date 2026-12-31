@@ -1358,6 +1358,79 @@ $sidebar-speed: 0.25s ease;
   }
 }
 
+.project-card {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+
+  &[hidden] { display: none; }
+
+  &:focus-visible {
+    outline: 3px solid #00e5ff;
+    outline-offset: 3px;
+  }
+
+  h2 {
+    color: #e2eaf4;
+    font-size: 1.1rem;
+    margin: 0 0 0.35rem;
+  }
+
+  img {
+    background: #0a0d13;
+    border-radius: 6px;
+    flex: 0 0 auto;
+    height: 104px;
+    object-fit: contain;
+    width: 104px;
+  }
+}
+
+.project-video {
+  color: #00e5ff;
+  display: inline-block;
+  font-size: $fs-300;
+  margin-top: 0.4rem;
+}
+
+.project-video-none { color: #8b949e; }
+
+.project-search {
+  margin: 1.5rem 0;
+
+  label {
+    color: #e2eaf4;
+    display: block;
+    margin-bottom: 0.4rem;
+  }
+
+  input {
+    background: #161b22;
+    border: 1px solid #6e7681;
+    border-radius: 6px;
+    box-sizing: border-box;
+    color: #e2eaf4;
+    font-family: inherit;
+    font-size: max(16px, 1rem); // under 16px, iPhones zoom in
+    padding: 0.7rem 1rem;
+    width: 100%;
+
+    &::placeholder { color: #8b949e; }
+
+    &:focus-visible {
+      outline: 3px solid #00e5ff;
+      outline-offset: 2px;
+    }
+  }
+
+  p {
+    color: #8b949e;
+    margin: 0.6rem 0 0;
+    min-height: 1.6em;
+  }
+}
+
 // ============================================================
 // Two-column split layout (Projects + About pages)
 // ============================================================

@@ -4,6 +4,11 @@ title: "Make a Desk Radar That Tells You What's Flying Nearby"
 description: "A little round radar for your desk that tells you which planes are flying near your home. One board, no wires, no sign-ups. Code to copy and paste."
 date: 2026-12-30
 permalink: /guides/esp32-plane-radar/
+project:          # its card on /go/youtube/; words are what people might search for
+  name: "Plane radar"
+  line: "Shows the planes flying near your home."
+  picture: /assets/images/esp32-plane-radar.gif
+  words: "aeroplane, airplane, aircraft, flight, flights, flight tracker, airport, sky, helicopter, jet"
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, round-display, planes, radar]

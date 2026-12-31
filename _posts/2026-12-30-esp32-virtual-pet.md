@@ -4,6 +4,11 @@ title: "Make a Desk Pet That Keeps You Company (ESP32)"
 description: "A tiny pet to keep on your desk. It gets hungry, bored and sleepy, and you look after it with one knob. Push-on wires and code to copy and paste."
 date: 2026-12-30
 permalink: /guides/esp32-virtual-pet/
+project:          # its card on /go/youtube/; words are what people might search for
+  name: "Virtual pet"
+  line: "A tiny cat called Pip to feed and play with."
+  picture: /assets/images/esp32-virtual-pet.gif
+  words: "pip, cat, kitten, tamagotchi, animal, game, toy, feed, digital pet"
 guide_topic: "ESP32 and screens"
 categories: [guides]
 tags: [esp32, oled, rotary-encoder, virtual-pet]
