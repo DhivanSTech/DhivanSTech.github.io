@@ -17,7 +17,7 @@ variants:
     price: "£7.99"
     url: "https://www.amazon.co.uk/dp/B0HTVY2H5B"
     image: "https://m.media-amazon.com/images/I/31mS7P7jXqL.jpg"
-    stock: in
+    stock: low
   - label: "Pack of 6"
     asin: "B0HTVQZDFX"
     price: "£11.99"
