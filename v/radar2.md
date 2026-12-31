@@ -1,0 +1,3 @@
+---
+permalink: /v/radar2/
+---

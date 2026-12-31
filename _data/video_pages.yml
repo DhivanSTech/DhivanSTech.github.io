@@ -1,0 +1,50 @@
+# One page per YouTube video, at the address in its QR code: buddy1 is
+# /v/buddy1/. It shows the guide as it is (_layouts/video-page.html), so our
+# counter and Amazon can tell the videos apart.
+#
+# To add one: an entry here, and a file like v/buddy1.md with only its address.
+# Lower case, or the counter won't count it. Never change or reuse an address
+# once its video is public.
+#
+# tag: the whole link Amazon Attribution gives for the video. Every link to our
+# products on its page then carries it. Empty means the normal links.
+buddy1:
+  video: Desk buddy how-to
+  guide: /guides/esp32-desk-buddy/
+  tag: ""
+buddy2:
+  video: Desk buddy showcase
+  guide: /guides/esp32-desk-buddy/
+  tag: ""
+radar1:
+  video: Plane radar how-to
+  guide: /guides/esp32-plane-radar/
+  tag: ""
+radar2:
+  video: Plane radar showcase
+  guide: /guides/esp32-plane-radar/
+  tag: ""
+pet1:
+  video: Virtual pet how-to
+  guide: /guides/esp32-virtual-pet/
+  tag: ""
+pet2:
+  video: Virtual pet showcase
+  guide: /guides/esp32-virtual-pet/
+  tag: ""
+humid1:
+  video: Humidity sensor how-to
+  guide: /guides/esp32-humidity-sensor/
+  tag: ""
+humid2:
+  video: Humidity sensor showcase
+  guide: /guides/esp32-humidity-sensor/
+  tag: ""
+clock1:
+  video: Desk clock how-to
+  guide: /guides/esp32-round-weather-clock/
+  tag: ""
+clock2:
+  video: Desk clock showcase
+  guide: /guides/esp32-round-weather-clock/
+  tag: ""

@@ -29,6 +29,14 @@ defaults:
       type: bundles
     values:
       layout: bundle
+  # A guide at a YouTube video's own address (_data/video_pages.yml), kept out
+  # of Google and the site search. No cookies: our own counter only.
+  - scope:
+      path: "v"
+    values:
+      layout: video-page
+      noindex: true
+      sitemap: false
 
 # Build settings
 theme: minima

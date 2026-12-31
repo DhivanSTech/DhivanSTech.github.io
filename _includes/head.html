@@ -2,11 +2,20 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- seo -%}
+  {%- if page.layout == "video-page" -%}
+    {%- comment -%} A guide at a video's own address: point to the real one. {%- endcomment -%}
+    {%- assign name = page.url | remove: "/v/" | remove: "/" -%}
+    {%- assign guide = site.posts | where: "url", site.data.video_pages[name].guide | first -%}
+    <title>{{ guide.title | escape }} | {{ site.title }}</title>
+    <meta name="description" content="{{ guide.description | escape }}">
+    <link rel="canonical" href="{{ guide.url | absolute_url }}">
+  {%- else -%}
+    {%- seo -%}
+  {%- endif -%}
   {%- if page.noindex -%}<meta name="robots" content="noindex">{%- endif -%}
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}?v={{ site.time | date: '%s' }}">
   {%- feed_meta -%}
-  {%- if jekyll.environment == 'production' and site.google_analytics -%}
+  {%- if jekyll.environment == 'production' and site.google_analytics and page.layout != "video-page" -%}
     {%- include google-analytics.html -%}
   {%- endif -%}
 </head>

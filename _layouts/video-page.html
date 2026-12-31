@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{%- comment -%}
+  A guide shown at a video's own address (_data/video_pages.yml). With an
+  Amazon tag set, every link to our Amazon products carries it, and links to
+  the guide's parts in our shop go straight to Amazon, or the tag would be lost.
+{%- endcomment -%}
+{%- assign name = page.url | remove: "/v/" | remove: "/" -%}
+{%- assign entry = site.data.video_pages[name] -%}
+{%- assign guide = site.posts | where: "url", entry.guide | first -%}
+{%- capture body -%}
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ guide.title | escape }}</h1>
+  </header>
+  {% include parts-used.html products=guide.products %}
+  <div class="post-content">
+    {{ guide.content }}
+  </div>
+</article>
+{%- endcapture -%}
+{%- assign query = entry.tag | split: "?" | last | strip | replace: "&amp;", "&" | replace: "&", "&amp;" -%}
+{%- if query != "" -%}
+  {%- for part in site.data.catalog -%}
+    {%- capture amazon -%}href="{{ part.amazon_url }}"{%- endcapture -%}
+    {%- capture tagged -%}href="{{ part.amazon_url }}?{{ query }}"{%- endcapture -%}
+    {%- if guide.products contains part.asin -%}
+      {%- capture shop -%}href="{{ part.page_url }}"{%- endcapture -%}
+      {%- assign body = body | replace: shop, tagged -%}
+    {%- endif -%}
+    {%- assign body = body | replace: amazon, tagged -%}
+  {%- endfor -%}
+{%- endif -%}
+{{ body }}
