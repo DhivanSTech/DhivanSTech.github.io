@@ -43,9 +43,9 @@ rather than treating its backlog table as a complete picture of what's built.
 ## Needs my attention now
 
 - [ ] Populate "Tested by DST" (`verified_specs`) on more real products — the round touch display board (2026-12-28) is the first (`Planning/dst-growth-strategy.md` §8 #4)
-- [ ] Keep writing guides, no fixed cadence. Latest seven live 29 Dec 2026: breadboards (with lesson plan), ESP32 not showing up, safe ESP32 pins, ESP32 vs C3 vs S3, flush vs side cutters, straight or curved tweezers, LCD vs OLED (Google still to be asked about the last two, 30 Dec). Next ideas: SSD1306 vs SH1106, UT89XD vs UT61E+, KY-040 with ESP32 (§4.1)
-- [ ] Build the six ESP32 screen guides for real and film them. Live 30 Dec 2026 with live prices: small, round and two-screen desk buddy, desk pet, weather clock, plane radar. Checked by simulation and compile only. Ask Google to read them.
-- [ ] Room humidity sensor and its Home Assistant alert, live 30 Dec 2026. Checked by simulation and compile only. Add our DHT22 sensor's link to both when it's on sale, test powering it from D13 on a real board, and try the alert in a real Home Assistant. Ask Google to read them.
+- [ ] Keep writing guides, no fixed cadence. Latest seven live 29 Dec 2026: breadboards (with lesson plan), ESP32 not showing up, safe ESP32 pins, ESP32 vs C3 vs S3, flush vs side cutters, straight or curved tweezers, LCD vs OLED. Next ideas: SSD1306 vs SH1106, UT89XD vs UT61E+, KY-040 with ESP32 (§4.1)
+- [ ] Build the six ESP32 screen guides for real and film them. Live 30 Dec 2026 with live prices: small, round and two-screen desk buddy, desk pet, weather clock, plane radar. Checked by simulation and compile only. All on Google or asked for, 1 Jan 2027.
+- [ ] Room humidity sensor and its Home Assistant alert, live 30 Dec 2026. Checked by simulation and compile only. Add our DHT22 sensor's link to both when it's on sale, test powering it from D13 on a real board, and try the alert in a real Home Assistant. Both on Google, 1 Jan 2027.
 - [ ] Real DST-taken product photography, best-sellers first — same physical-work blocker as the item above (§8 #7b)
 
 ## Waiting, not blocking
