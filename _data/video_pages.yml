@@ -48,3 +48,7 @@ clock2:
   video: Desk clock showcase
   guide: /guides/esp32-round-weather-clock/
   tag: ""
+tiny1:
+  video: Solder a tiny part
+  guide: /guides/solder-smd-parts/
+  tag: ""

@@ -9,6 +9,7 @@ categories: [guides]
 tags: [tweezers, soldering, smd, tools]
 products:
   - B0DMV1DTR3
+videos: []
 ---
 
 **SMD** parts are the tiny ones that sit flat on a circuit board, with no wires through holes. You can solder them by hand. You need tweezers, good light, and not to sneeze.
@@ -19,7 +20,7 @@ products:
 - **A soldering iron with a small tip.** One with a temperature setting makes this much easier.
 - **Thin solder with flux inside.** 0.5 mm is a good size.
 - **Solder wick,** a copper braid that soaks up extra solder.
-- **Your phone.** Zoom in with the camera to check your work.
+- **A magnifying glass** to check your work. Zooming in with your phone camera works too.
 - **Something to practise on,** like the board from a dead gadget that ran on batteries.
 
 ## How tiny is tiny?
@@ -82,7 +83,7 @@ The same idea, with more legs.
 
 ## Check your work
 
-1. **Zoom in with your phone.** Each joint should be smooth and touch both the pad and the part.
+1. **Look closely with a magnifying glass,** or zoom in with your phone. Each joint should be smooth and touch both the pad and the part.
 2. **Look between the legs** for solder joining two that shouldn't be.
 3. **Test it before you power it.** Use the beep setting on a multimeter. Two legs next to each other shouldn't beep, unless the board joins them on purpose. New to that? See [how to use a multimeter](/guides/how-to-use-a-multimeter/).
 
