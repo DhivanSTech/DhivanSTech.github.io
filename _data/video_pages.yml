@@ -52,3 +52,15 @@ tiny1:
   video: Solder a tiny part
   guide: /guides/solder-smd-parts/
   tag: ""
+bread1:
+  video: "Breadboard: why the light went out"
+  guide: /guides/how-a-breadboard-works/
+  tag: ""
+static1:
+  video: "Anti-static tweezers"
+  guide: /guides/straight-or-curved-tweezers/
+  tag: ""
+made1:
+  video: "How tweezers are made"
+  guide: /guides/straight-or-curved-tweezers/
+  tag: ""

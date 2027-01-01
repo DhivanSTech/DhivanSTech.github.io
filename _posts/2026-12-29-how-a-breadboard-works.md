@@ -12,6 +12,7 @@ products:
   - B0DLYTCS3J
   - B0DLYXPZ17
   - B0HT72Q4WM
+videos: []
 ---
 
 A breadboard joins parts together without soldering. You push the legs into the holes, and metal strips hidden inside connect them.

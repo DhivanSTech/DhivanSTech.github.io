@@ -9,6 +9,7 @@ categories: [guides]
 tags: [tweezers, soldering, tools]
 products:
   - B0DMV1DTR3
+videos: []
 ---
 
 - **Straight tweezers** are for picking up and placing small parts in the open.
@@ -62,7 +63,33 @@ You can carry a static charge without feeling it, and a zap can damage a chip. A
 
 Their coating lets a charge drain away slowly instead of jumping all at once. But the charge needs somewhere to go, so the tweezers only help **if you're grounded too**. For chips and bare boards, wear a wrist strap or work on a grounded mat.
 
+### How much static are we talking about?
+
+| | Volts |
+|---|---|
+| Walking on carpet in dry air | Up to 35,000 |
+| Walking on carpet in damp air | About 1,500 |
+| Most people can't feel a zap below | About 2,000 |
+| Some chips can be damaged by | Under 100 |
+
+So you can damage a chip and never know you did it.
+
+### How the coating works
+
+Bare metal lets a charge through all at once. Black anti-static coatings are often a plastic with tiny conductive bits mixed in, so the charge trickles through instead.
+
 **Anti-static doesn't mean shock-proof.** The tips are bare metal and carry electricity. Never use them on anything that's plugged in, and don't bridge a battery's two ends.
+
+## How tweezers are made
+
+Ways differ between factories, but it usually goes like this:
+
+1. **Cut** two flat pieces from sheet metal and press them to shape.
+2. **Join** them at the back, so they make a narrow Y.
+3. **Grind** the tips while they're pushed together, so they meet exactly.
+4. **Straighten, clean and finish** them. Anti-static ones get their coating.
+
+That's why a bent tip matters: the two were ground as a pair.
 
 ## Look after the tips
 
@@ -94,4 +121,7 @@ Both are stainless steel with a black anti-static coating.
 - Soldering a two-ended part: [Joseph Eoff: soldering SMD passives](https://josepheoff.github.io/posts/howtosolder-11soldersmdpassive).
 - Straight and curved tips for small parts: [Pololu](https://www.pololu.com/product/1628).
 - Tweezers grounded through the person and the bench: [ESD Association, Part 3](https://esda.org/assets/Documents/Fundamentals-of-ESD-Part-3-Basic-ESD-Control-Procedures-and-Materials.pdf).
+- Static from walking, and what chips can take: [ESD Association, Part 1](https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/).
+- What you can feel: [Desco, quoting the ESD Association handbook](https://desco.blog/2012/07/30/electrostatic-discharge-esd-person-can-feel).
+- What anti-static coatings are made of: [Ideal-tek](https://www.ideal-tek.com/catalogue/8/tweezers/esd-epoxy-coated-tweezers), for their own tweezers.
 - Lengths and shapes: our own tweezers, measured.
