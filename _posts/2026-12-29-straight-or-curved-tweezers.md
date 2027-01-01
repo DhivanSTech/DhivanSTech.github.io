@@ -87,7 +87,8 @@ Ways differ between factories, but it usually goes like this:
 1. **Cut** two flat pieces from sheet metal and press them to shape.
 2. **Join** them at the back, so they make a narrow Y.
 3. **Grind** the tips while they're pushed together, so they meet exactly.
-4. **Straighten, clean and finish** them. Anti-static ones get their coating.
+4. **Straighten** them by hand, then clean them.
+5. **Coat** them, if they're anti-static. Many coatings are a powder, charged with static so it sticks, then baked hard.
 
 That's why a bent tip matters: the two were ground as a pair.
 
@@ -124,4 +125,5 @@ Both are stainless steel with a black anti-static coating.
 - Static from walking, and what chips can take: [ESD Association, Part 1](https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/).
 - What you can feel: [Desco, quoting the ESD Association handbook](https://desco.blog/2012/07/30/electrostatic-discharge-esd-person-can-feel).
 - What anti-static coatings are made of: [Ideal-tek](https://www.ideal-tek.com/catalogue/8/tweezers/esd-epoxy-coated-tweezers), for their own tweezers.
+- How powder coating works: [Wikipedia](https://en.wikipedia.org/wiki/Powder_coating).
 - Lengths and shapes: our own tweezers, measured.
