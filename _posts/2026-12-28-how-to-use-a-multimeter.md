@@ -21,7 +21,7 @@ This guide uses the [UNI-T UT89X](/shop/uni-t-ut89x-digital-multimeter-professio
 
 ## Plug in the probes
 
-<img src="/assets/images/multimeter-leads.svg" alt="Black probe goes in COM and red probe goes in the socket marked V and ohm. Leave the 20 A and mA sockets empty" width="520" height="470" style="width:100%;max-width:440px;height:auto">
+<img src="/assets/images/multimeter-leads.svg" alt="Black probe in COM at the bottom right. Red probe in the V and ohm socket above it. The two sockets on the left stay empty" width="520" height="470" style="width:100%;max-width:440px;height:auto">
 
 - **Black** goes in **COM**.
 - **Red** goes in the one marked **V** and **Ω**.
@@ -40,7 +40,7 @@ Leave them there for every test on this page. **Never test a battery with the re
 
 ## Test a battery
 
-1. Turn the dial to **V with a straight line** (V⎓).
+1. Turn the dial to **V with a straight line** (V⎓). Pick **6** for an AA, AAA or 18650, or **60** for a car battery.
 2. Touch **red to +** and **black to −**.
 3. Read the number.
 

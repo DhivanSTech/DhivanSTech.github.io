@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-label="Top left corner of the meter against a mains cable" font-family="Arial, Helvetica, sans-serif">
+<rect width="520" height="360" rx="12" fill="#0d1117"/><path d="M30 92H490" stroke="#c9d1d9" stroke-width="20" stroke-linecap="round"/><text x="490" y="62" fill="#c9d1d9" font-size="20" text-anchor="end">mains cable</text>
+<rect x="190" y="112" width="180" height="270" rx="20" fill="#b3262b"/><rect x="204" y="126" width="152" height="260" rx="12" fill="#161b22"/><rect x="250" y="116" width="60" height="9" rx="4" fill="#f2cc60"/>
+<rect x="216" y="142" width="128" height="62" rx="6" fill="#a8d4f0"/><text x="280" y="184" fill="#0d1117" font-size="34" text-anchor="middle" font-weight="bold">- - -</text>
+<circle cx="280" cy="284" r="46" fill="#0d1117" stroke="#30363d" stroke-width="4"/><path d="M280 284V246" stroke="#ff7b72" stroke-width="7" stroke-linecap="round"/><text x="280" y="230" fill="#00e5ff" font-size="17" text-anchor="middle" font-weight="bold">NCV</text>
+<circle cx="200" cy="118" r="24" fill="none" stroke="#00e5ff" stroke-width="5"/><text x="88" y="160" fill="#00e5ff" font-size="20" text-anchor="middle">this corner</text><path d="M128 146L172 126" stroke="#00e5ff" stroke-width="4"/>
+<text x="440" y="180" fill="#f2cc60" font-size="22" text-anchor="middle">beep beep</text></svg>
