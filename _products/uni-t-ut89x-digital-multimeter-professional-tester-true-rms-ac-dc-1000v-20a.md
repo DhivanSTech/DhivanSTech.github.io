@@ -4,7 +4,7 @@ title: "UNI-T UT89X Digital Multimeter, True RMS"
 description: "UNI-T UT89X multimeter with true RMS. Measures AC and DC up to 1000V and 20A, plus temperature. For electronics, home and car work."
 category: "test-equipment"
 price: "£58.29"
-stock: in
+stock: low
 amazon_url: "https://www.amazon.co.uk/dp/B07WYQHCY5"
 asin: "B07WYQHCY5"
 image: "https://m.media-amazon.com/images/I/51-dWfEV+zL.jpg"
