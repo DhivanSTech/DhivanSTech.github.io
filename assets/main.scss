@@ -2278,6 +2278,51 @@ $sidebar-speed: 0.25s ease;
   }
 }
 
+// Pictures and words from our Amazon A+ pages (_includes/aplus.html)
+.aplus {
+  margin: 2rem 0;
+  color: #c9d1d9;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  h2 { color: #ffffff; font-size: 1.4rem; margin: 1rem 0 0.3rem; }
+  h3 { color: #ffffff; font-size: 1.05rem; margin: 0.7rem 0 0.2rem; }
+  p { line-height: 1.6; margin: 0 0 1.75rem; }
+}
+
+.aplus-close-ups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+
+    > div { display: grid; grid-template-columns: 7rem 1fr; gap: 0.9rem; align-items: center; }
+    h3 { margin-top: 0; }
+    p { margin: 0; }
+  }
+}
+
+.aplus-compare {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+
+  table { width: 100%; min-width: 34rem; border-collapse: collapse; margin: 0.5rem 0 0; }
+  tr, tr:nth-child(even) { background: none; }
+  th, td { border: 1px solid #21262d; padding: 0.6rem; text-align: center; vertical-align: bottom; background: none; color: #c9d1d9; }
+  tbody th { text-align: left; }
+  th img { width: 4.5rem; margin: 0 auto 0.5rem; }
+  .aplus-this { background: rgba(0, 229, 255, 0.08); }
+}
+
 .parts-used,
 .featured-in,
 .related-products,

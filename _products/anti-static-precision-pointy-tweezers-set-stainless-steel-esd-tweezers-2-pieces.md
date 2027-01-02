@@ -25,5 +25,8 @@ specs:
 related:
   - B0DR9788MS
   - B0DLYTCS3J
+keep_text: true  # our own text: the Amazon sync leaves it alone
 ---
-Introducing the 2pcs/lot Anti-static Precision Tweezers Set - an essential tool for electronics repair and maintenance. This set comprises two high-quality stainless steel tweezers designed with an anti-static coating, ensuring safe handling of sensitive electronic components. The precision tips allow for precise gripping and manipulation of even the smallest parts, making them indispensable for intricate tasks like soldering, component replacement, and circuit board work. With their durable construction and anti-static properties, these tweezers are a must-have in any electronics enthusiast's or professional's toolkit. Upgrade your workbench with this reliable and versatile set today.
+Two pairs of fine-point tweezers for small jobs: electronics, soldering, phone and watch repair, and model making.
+
+The straight pair picks up tiny parts, wires and decals. The curved pair reaches around taller parts, so your hand doesn't block the view. Both are stainless steel with an anti-static coating, which helps protect chips and circuit boards while you work.

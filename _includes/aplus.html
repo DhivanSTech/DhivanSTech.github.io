@@ -1,0 +1,61 @@
+{% comment %} The pictures and words from our Amazon A+ pages (_data/aplus.json), shown on every product page with a matching ASIN. {% endcomment %}
+{% assign aplus = nil %}
+{% for set in site.data.aplus %}
+  {% if set.asins contains page.asin %}{% assign aplus = set %}{% endif %}
+  {% for v in page.variants %}{% if set.asins contains v.asin %}{% assign aplus = set %}{% endif %}{% endfor %}
+{% endfor %}
+{% if aplus %}
+{% assign pic = "/assets/images/aplus/" | append: aplus.key | append: "-" | relative_url %}
+<section class="aplus">
+  <img src="{{ pic }}head.jpg" alt="{{ aplus.head.alt }}" width="1400" height="866" loading="lazy">
+  <h2>{{ aplus.head.title }}</h2>
+  <p>{{ aplus.head.text }}</p>
+
+  <div class="aplus-close-ups">
+    {% for c in aplus.close_ups %}
+    <div>
+      <img src="{{ pic }}sq{{ forloop.index }}.jpg" alt="{{ c.alt }}" width="600" height="600" loading="lazy">
+      <div>
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.text }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <img src="{{ pic }}how.jpg" alt="{{ aplus.how.alt }}" width="1400" height="866" loading="lazy">
+  <h2>{{ aplus.how.title }}</h2>
+  <p>{{ aplus.how.text }}</p>
+
+  {% if aplus.compare %}
+  <h2>Compare</h2>
+  <div class="aplus-compare">
+    <table>
+      <thead>
+        <tr>
+          <td></td>
+          {% for col in aplus.compare.columns %}
+          {% assign item = site.data.catalog | where: "asin", col.asin | first %}
+          <th scope="col"{% if col.asin == page.asin %} class="aplus-this"{% endif %}>
+            {% if item and col.asin != page.asin %}<a href="{{ item.page_url | relative_url }}">{% endif %}
+            <img src="{{ pic }}cmp{{ forloop.index }}.jpg" alt="" width="300" height="600" loading="lazy">
+            {{ col.name }}
+            {% if item and col.asin != page.asin %}</a>{% endif %}
+          </th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in aplus.compare.rows %}
+        {% assign r = forloop.index0 %}
+        <tr>
+          <th scope="row">{{ row }}</th>
+          {% for col in aplus.compare.columns %}<td{% if col.asin == page.asin %} class="aplus-this"{% endif %}>{% if col.marks[r] %}Yes{% else %}-{% endif %}</td>{% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+</section>
+{% endif %}

@@ -1,0 +1,234 @@
+[
+  {
+    "key": "3dtools",
+    "asins": [
+      "B0HTVQNYYT",
+      "B0HTVPMTKF",
+      "B0HTVLQMNG",
+      "B0HTVL12K1",
+      "B0HTVQMC8R"
+    ],
+    "head": {
+      "title": "Tools for every 3D print",
+      "text": "A scraper, flush cutters, a deburring tool and nozzle needles. Buy one, or get them together in the DST 3D Printer Tool Kit.",
+      "alt": "DST scraper, flush cutters, deburring tool and nozzle needles"
+    },
+    "close_ups": [
+      {
+        "title": "Scraper with nozzle brush",
+        "text": "An SK5 steel blade lifts the print. The silicone brush on the handle cleans the nozzle. A magnet on the back holds it on your printer.",
+        "alt": "Close-up of the scraper blade and nozzle brush"
+      },
+      {
+        "title": "Flush cutters",
+        "text": "The flat jaws cut supports and brims level with the print. A spring opens them again after every cut.",
+        "alt": "Close-up of the flush cutter jaws"
+      },
+      {
+        "title": "Deburring tool",
+        "text": "The blade turns as it follows the edge, so it takes off burrs and brim marks. The handle is slim aluminium.",
+        "alt": "Close-up of the deburring blade"
+      }
+    ],
+    "how": {
+      "title": "How to use them",
+      "text": "Let the build plate cool first. Lift the print, trim the supports, then smooth the edges. Use a needle only when the nozzle is hot, and take care not to touch it.",
+      "alt": "Four steps: lift, trim, finish and clear the nozzle"
+    },
+    "compare": {
+      "rows": [
+        "Lifts prints",
+        "Trims supports",
+        "Smooths edges",
+        "Clears nozzles"
+      ],
+      "columns": [
+        {
+          "asin": "B0HTVQNYYT",
+          "name": "Tool Kit",
+          "marks": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "asin": "B0HTVPMTKF",
+          "name": "Scraper",
+          "marks": [
+            true,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "asin": "B0HTVLQMNG",
+          "name": "Flush Cutters",
+          "marks": [
+            false,
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "asin": "B0HTVL12K1",
+          "name": "Deburring Tool",
+          "marks": [
+            false,
+            false,
+            true,
+            false
+          ]
+        },
+        {
+          "asin": "B0HTVQMC8R",
+          "name": "Nozzle Needles",
+          "marks": [
+            false,
+            false,
+            false,
+            true
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "key": "esp32",
+    "asins": [
+      "B0DJPZHZ1X"
+    ],
+    "head": {
+      "title": "A small board that gets your project online",
+      "text": "Make sensors, displays, lights and smart home gadgets. The pins are already soldered, so you can start straight away.",
+      "alt": "DST ESP32 WROOM-32 board with USB-C"
+    },
+    "close_ups": [
+      {
+        "title": "Wi-Fi and Bluetooth",
+        "text": "2.4 GHz Wi-Fi, Bluetooth 4.2 and BLE, all on one board.",
+        "alt": "Close-up of the ESP32 module"
+      },
+      {
+        "title": "USB-C",
+        "text": "One cable powers the board and uploads your code.",
+        "alt": "Close-up of the USB-C socket"
+      },
+      {
+        "title": "30 pins, soldered",
+        "text": "Connect sensors, screens, buttons and lights with jumper wires.",
+        "alt": "Close-up of the soldered pins"
+      }
+    ],
+    "how": {
+      "title": "Your first upload",
+      "text": "Install the Arduino IDE and add ESP32 support. Pick ESP32 Dev Module and the right port, then press Upload. If the port is missing, install the CH340 driver.",
+      "alt": "Three steps: plug in, pick the board, upload"
+    }
+  },
+  {
+    "key": "breadboard",
+    "asins": [
+      "B0DLYTCS3J",
+      "B0DSGJZ1XN",
+      "B0DLYXPZ17",
+      "B0DSJSNM61"
+    ],
+    "head": {
+      "title": "Try your circuit first",
+      "text": "Push in parts and wires, test your idea, then change it. Nothing is permanent.",
+      "alt": "DST half-size solderless breadboard"
+    },
+    "close_ups": [
+      {
+        "title": "Numbered and lettered",
+        "text": "Each row and column is marked, so it is easy to follow a wiring picture.",
+        "alt": "Close-up of the breadboard holes"
+      },
+      {
+        "title": "Power along the edges",
+        "text": "The red and blue lines mark the + and - rails that feed your circuit.",
+        "alt": "Close-up of the power rail"
+      },
+      {
+        "title": "Standard spacing",
+        "text": "Holes are 2.54 mm apart, to fit common electronic parts and jumper wires.",
+        "alt": "Close-up of the full-size breadboard"
+      }
+    ],
+    "how": {
+      "title": "Half-size or full-size?",
+      "text": "Choose half-size for a few parts. Choose full-size when you need more room. On the full-size board, the power lines stop in the middle, so join both halves with a short wire.",
+      "alt": "Half-size and full-size breadboards with their sizes"
+    }
+  },
+  {
+    "key": "tweezers",
+    "asins": [
+      "B0DMV1DTR3"
+    ],
+    "head": {
+      "title": "For the parts your fingers can't hold",
+      "text": "Use them for electronics, soldering, model making and watch repair.",
+      "alt": "DST straight and curved precision tweezers"
+    },
+    "close_ups": [
+      {
+        "title": "Straight points",
+        "text": "Pick up tiny parts, wires and decals.",
+        "alt": "Close-up of the straight points"
+      },
+      {
+        "title": "Curved points",
+        "text": "Reach around taller parts without your hand blocking the view.",
+        "alt": "Close-up of the curved points"
+      },
+      {
+        "title": "Anti-static coating",
+        "text": "Helps protect chips and circuit boards while you work.",
+        "alt": "Close-up of the black anti-static coating"
+      }
+    ],
+    "how": {
+      "title": "Which pair should I use?",
+      "text": "Start with the straight pair. Swap to the curved pair if your hand gets in the way, or to hold a part flat while you solder. Never use them on anything plugged in.",
+      "alt": "Straight pair 140 mm and curved pair 122 mm"
+    }
+  },
+  {
+    "key": "round",
+    "asins": [
+      "B0HTZKPYMM"
+    ],
+    "head": {
+      "title": "A round touch screen you can code",
+      "text": "Make a desk clock, a dial, a weather display or a home control. The screen is already joined to the board.",
+      "alt": "DST round touch display showing a clock demo"
+    },
+    "close_ups": [
+      {
+        "title": "Touch screen",
+        "text": "1.28 inch round IPS screen, 240 x 240 dots.",
+        "alt": "Round screen showing a heating demo"
+      },
+      {
+        "title": "ESP32-S3 inside",
+        "text": "16 MB flash and 8 MB PSRAM give smooth graphics plenty of room.",
+        "alt": "Back of the board"
+      },
+      {
+        "title": "USB-C",
+        "text": "Use one cable for power and to upload your code.",
+        "alt": "Close-up of the USB-C socket"
+      }
+    ],
+    "how": {
+      "title": "Make it yours",
+      "text": "Use the Arduino IDE, ESP-IDF, ESPHome or MicroPython. To turn it on, hold the PWR button for 3 seconds. The pictures show demo screens, and your own code decides what appears.",
+      "alt": "Demo screens: weather, gauge and home controls"
+    }
+  }
+]

@@ -214,6 +214,8 @@ layout: default
     {{ content }}
   </div>
 
+  {% include aplus.html %}
+
   {% assign featured_count = 0 %}
   {% assign page_asins = "|" %}
   {% if page.asin %}

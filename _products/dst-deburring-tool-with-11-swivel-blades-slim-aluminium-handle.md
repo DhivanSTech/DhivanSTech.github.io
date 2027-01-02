@@ -15,5 +15,8 @@ images:
 featured: false
 badge: ""
 tags: []
+specs:
+  handle: "123 mm long, 12 mm wide, slim aluminium"
+  blades: "BS1010"
 ---
 A slim metal deburring tool for finishing 3D prints and cleaning sharp edges. The aluminium handle is 123 mm long and 12 mm across, so it sits in the hand like a pen. The blade swivels 360 degrees and follows the edge, taking off elephant foot, brim marks and burrs in one pass. Comes with 11 BS1010 blades, with the spares kept in a clear case. Works on PLA, PETG and ABS prints, plastic pipe, aluminium, copper and wood.
